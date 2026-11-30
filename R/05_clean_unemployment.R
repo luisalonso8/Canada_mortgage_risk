@@ -1,8 +1,9 @@
+source("R/helpers.R")
 library(cansim)
 library(dplyr)
 library(readr)
 
-lfs <- get_cansim("14-10-0287-01")
+lfs <- get_cansim_snapshot("14-10-0287-01")
 
 # match province names to the CMHC panel
 name_map <- c("Newfoundland and Labrador" = "Newfoundland",

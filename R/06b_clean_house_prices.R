@@ -1,11 +1,12 @@
-library(cansim)
 library(dplyr)
+library(cansim)
+source("R/helpers.R")
 library(readr)
 
 # Statistics Canada, New Housing Price Index (table 18-10-0205-01), monthly,
 # December 2016 = 100. It measures prices of new homes from builders, not
 # resale prices, so it is a proxy for local house price conditions.
-nhpi <- get_cansim("18-10-0205-01")
+nhpi <- get_cansim_snapshot("18-10-0205-01")
 
 provinces <- c("Newfoundland and Labrador", "Prince Edward Island",
                "Nova Scotia", "New Brunswick", "Quebec", "Ontario",

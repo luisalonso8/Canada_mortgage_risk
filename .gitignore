@@ -20,3 +20,6 @@ outputs/*.rds
 
 Rplots.pdf
 run_log*.txt
+!data/raw/*.rds
+!data/raw/*.json
+.Rapp.history

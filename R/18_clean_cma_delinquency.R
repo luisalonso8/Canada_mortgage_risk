@@ -1,3 +1,4 @@
+source("R/helpers.R")
 library(dplyr)
 library(tidyr)
 library(readr)
@@ -35,7 +36,7 @@ non_cma <- c("canada", "newfoundland", "newfoundlandandlabrador", "princeedwardi
              "northwestterritories", "nunavut")
 
 # 3. Labour Force Survey CMAs (names with a comma; skip the Ottawa-Gatineau parts)
-lfs_cma <- get_cansim("14-10-0459-01") |>
+lfs_cma <- get_cansim_snapshot("14-10-0459-01") |>
   distinct(GEO) |>
   mutate(GEO = as.character(GEO)) |>
   filter(grepl(",", GEO), !grepl("part,", GEO)) |>

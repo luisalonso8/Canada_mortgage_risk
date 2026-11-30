@@ -1,3 +1,4 @@
+source("R/helpers.R")
 library(dplyr)
 library(readr)
 library(cansim)
@@ -9,7 +10,7 @@ norm <- function(x) {
 }
 
 # 1. unemployment rate (seasonally adjusted, 3-month moving average), monthly
-lfs <- get_cansim("14-10-0459-01") |>
+lfs <- get_cansim_snapshot("14-10-0459-01") |>
   filter(`Labour force characteristics` == "Unemployment rate",
          `Data type` == "Seasonally adjusted",
          Statistics == "Estimate") |>
