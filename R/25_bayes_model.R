@@ -83,9 +83,8 @@ formula_dyn <- bf(
     hpi_mean + rate_l4 + covid + qtr + (1 + unemp_within | province)
 )
 
-priors_dyn <- c(priors,summary(fit_dyn, digits = 4)
-hypothesis(fit_dyn, "hpi_within / (1 - log_delinq_l1) = 0")
-                prior(normal(1, 0.5), class = b, coef = log_delinq_l1))
+priors_dyn <- c(priors, prior(normal(1, 0.5), class = b, coef = log_delinq_l1))
+
 
 fit_dyn <- brm(formula_dyn, data = panel_dyn, prior = priors_dyn,
                chains = 4, iter = 2000, warmup = 1000, cores = 4,
