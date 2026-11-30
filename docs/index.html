@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Luis Alonso Alvarez Portugal">
-<meta name="dcterms.date" content="2026-11-18">
+<meta name="dcterms.date" content="2026-11-30">
 
 <title>Canada Mortgage Delinquency: Unemployment, the Policy Rate and Out-of-Sample Validation</title>
 <style>
@@ -2193,6 +2193,7 @@ vertical-align: -.125em;
   <li><a href="#prediction" id="toc-prediction" class="nav-link" data-scroll-target="#prediction">Prediction</a></li>
   <li><a href="#scenarios-1" id="toc-scenarios-1" class="nav-link" data-scroll-target="#scenarios-1">Scenarios</a></li>
   <li><a href="#v2-adding-house-prices" id="toc-v2-adding-house-prices" class="nav-link" data-scroll-target="#v2-adding-house-prices">v2: Adding house prices</a></li>
+  <li><a href="#v3-bayesian-hierarchical-model" id="toc-v3-bayesian-hierarchical-model" class="nav-link" data-scroll-target="#v3-bayesian-hierarchical-model">v3: Bayesian hierarchical model</a></li>
   </ul></li>
   <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
   <li><a href="#conclusions" id="toc-conclusions" class="nav-link" data-scroll-target="#conclusions">Conclusions</a></li>
@@ -2220,7 +2221,7 @@ vertical-align: -.125em;
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 18, 2026</p>
+      <p class="date">November 30, 2026</p>
     </div>
   </div>
   
@@ -2741,8 +2742,8 @@ vertical-align: -.125em;
 <li><strong>Specification c:</strong> adds last quarter’s delinquency as a regressor, alongside unemployment and the covid indicator.</li>
 </ul>
 <p>Adding house prices reduces the unemployment coefficient by 27% (a), 11% (b) and 33% (c). Part of what unemployment appeared to explain was house prices. House prices are significant in specifications a and c (p &lt; 0.001) but not in b (p = 0.18).</p>
-<p>Variance inflation factors (VIF) for the regressors are all below 5 (house price growth 1.6, interest rate 1.3, covid indicator 1.7). Unemployment is the highest at 4.7, which matches its coefficient shrinking when house prices are added.</p>
-<p>Also, residual diagnostics show no strong departures from normality or constant variance.</p>
+<p>Variance inflation factors (VIF) for the regressors are all below 5 (house price growth 1.6, interest rate 1.3, covid indicator 1.7). Unemployment is the highest at 4.7, which matches its coefficient shrinking when house prices are added. Also, residual diagnostics show no strong departures from normality or constant variance.</p>
+<p>Results are similar when estimated by Poisson regression on the original rate: house price growth remains negative and significant (-0.053, p &lt; 0.001), and the other coefficients keep their signs.</p>
 </section>
 <section id="out-of-sample-validation-with-house-prices" class="level3">
 <h3 class="anchored" data-anchor-id="out-of-sample-validation-with-house-prices">Out-of-sample validation with house prices</h3>
@@ -2776,6 +2777,66 @@ vertical-align: -.125em;
 <p>The v2 house price result is predictive, not causal. Standard errors are clustered by province, and there are only ten provinces, so p-values should be read with caution.</p>
 </section>
 </section>
+<section id="v3-bayesian-hierarchical-model" class="level2">
+<h2 class="anchored" data-anchor-id="v3-bayesian-hierarchical-model">v3: Bayesian hierarchical model</h2>
+<section id="model" class="level3">
+<h3 class="anchored" data-anchor-id="model">Model</h3>
+<p>v3 refits the analysis as a Bayesian multilevel model. Each province gets its own baseline level and its own unemployment slope, drawn from a common distribution. Provinces with little information are pulled toward the average (partial pooling), which suits a panel with only ten provinces, and every estimate comes with its full uncertainty. Each province’s average unemployment and house price growth also enter the model, so the main coefficients keep the same meaning as in the fixed effects models: changes within a province over time. Priors are weakly informative.</p>
+</section>
+<section id="levels-model" class="level3">
+<h3 class="anchored" data-anchor-id="levels-model">Levels model</h3>
+<p>With the v2 specification, the estimates match v2. One more point of unemployment within a province is associated with about 14% higher delinquency. The intervals here are narrower than the clustered standard errors of v2. The reason is that the model treat residuals as independent over time.</p>
+</section>
+<section id="persistence" class="level3">
+<h3 class="anchored" data-anchor-id="persistence">Persistence</h3>
+<p>Delinquency moves slowly, soautoregressive errors were tested. The autoregressive coefficient came out at 1.00 (0.99 to 1.02), meaning the residuals behave like a random walk, and the other coefficients stopped being comparable (unemployment fell to 0.01, and the policy rate and covid changed sign). I therefore model persistence the way v1 did, with last quarter’s delinquency as a regressor.</p>
+</section>
+<section id="dynamic-model" class="level3">
+<h3 class="anchored" data-anchor-id="dynamic-model">Dynamic model</h3>
+<p>Last quarter’s delinquency has a coefficient of 0.95 (0.93 to 0.97).</p>
+<ul>
+<li><strong>House prices:</strong> the short-run effect is -0.008 (-0.010 to -0.005). The long-run effect is -0.146 (-0.239 to -0.098): a sustained one-point higher growth in house prices is associated with about 14% lower delinquency.</li>
+<li><strong>Unemployment:</strong> the short-run effect is 0.006 (-0.001 to 0.012). The long-run effect is 0.115 (-0.013 to 0.231), and its interval includes zero once house prices are in the model.</li>
+<li><strong>Policy rate:</strong> no short-run effect.</li>
+<li><strong>Provinces:</strong> they behave alike once persistence is modelled (spread of baselines 0.02, of unemployment slopes 0.002).</li>
+<li><strong>Seasonality:</strong> it appears in quarterly changes (quarter 2 about -0.06 and quarter 3 about -0.04, against quarter 1).</li>
+</ul>
+</section>
+<section id="out-of-sample-validation-with-the-bayesian-models" class="level3">
+<h3 class="anchored" data-anchor-id="out-of-sample-validation-with-the-bayesian-models">Out-of-sample validation with the Bayesian models</h3>
+<p>I fitted two versions on data up to 2021Q4, with and without house prices, and predicted one quarter ahead for the 16 quarters from 2022Q1 to 2025Q4 (160 observations).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Root mean squared error</th>
+<th>Mean absolute error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Without house prices</td>
+<td>0.0956</td>
+<td>0.0740</td>
+</tr>
+<tr class="even">
+<td>With house prices</td>
+<td>0.0876</td>
+<td>0.0646</td>
+</tr>
+</tbody>
+</table>
+<p>The model with house prices predicts better in 11 of 16 quarters. The difference in expected log predictive density is 21.4 (standard error 7.6). That standard error is optimistic, since the provinces move together within a quarter.</p>
+</section>
+<section id="scenarios-with-uncertainty" class="level3">
+<h3 class="anchored" data-anchor-id="scenarios-with-uncertainty">Scenarios with uncertainty</h3>
+<p>The scenarios follow the design above: unemployment rises by 2 or 4 points over four quarters and then stays there. House price growth and the policy rate are held at their last observed values, and the covid indicator is set to 0. For each posterior draw I project delinquency forward, adding quarter-to-quarter noise, and report the median with an 80% interval.</p>
+</section>
+<section id="sensitivity-to-priors" class="level3">
+<h3 class="anchored" data-anchor-id="sensitivity-to-priors">Sensitivity to priors</h3>
+<p>I refitted the dynamic model with a tighter and a wider prior on the coefficients and on the spread across provinces. No posterior median changes by more than 0.002, and no interval limit by more than 0.01.</p>
+</section>
+</section>
 </section>
 <section id="limitations" class="level1">
 <h1>Limitations</h1>
@@ -2786,7 +2847,7 @@ vertical-align: -.125em;
 <li>Ontario has 15 of the 33 metropolitan areas, so it weighs heavily in the pooled results.</li>
 <li>The long-run effect depends on persistence close to one (0.955) and is fragile.</li>
 <li>Validation uses only 16 test quarters. The test has low power, so a non-significant result does not mean the models are equal. The random forests were not tuned.</li>
-<li>The scenarios have no uncertainty bands and use a simple average across provinces, not one weighted by portfolio size.</li>
+<li>The scenarios have no uncertainty bands and use a simple average across provinces, not one weighted by portfolio size. -The v3 results are just associations estimated with ten provinces. The scenarios are simple conditional projections that hold house price growth and the policy rate fixed.</li>
 </ul>
 </section>
 <section id="conclusions" class="level1">

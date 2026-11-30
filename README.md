@@ -82,6 +82,17 @@ Main result: adding house price growth lowers out-of-sample forecast error (root
 
 Results from the first release are unchanged and remain available at tag `v1.0.0`.
 
+## v3: Bayesian hierarchical model
+
+v3 refits the model as a Bayesian multilevel model in R (`brms`), with province-level baselines and unemployment slopes, so that uncertainty is explicit and the small number of provinces is handled by partial pooling.
+
+Main result: with house prices in the model, delinquency is highly persistent (0.95 per quarter), and house price growth has a clear negative long-run association with delinquency, while the long-run unemployment effect becomes uncertain. House prices lower one-quarter-ahead error by about 8%. Under a four-point rise in unemployment, average delinquency after two years is about 12% higher than the baseline (80% interval 4% to 20%), about half the effect found before house prices were added.
+
+- `R/25_bayes_model.R` fits the models
+- `R/26_bayes_scenarios.R` builds the scenario bands
+- `R/27_bayes_validation.R` compares models with and without house prices out of sample
+- `R/28_bayes_sensitivity.R` checks sensitivity to the priors
+
 ## How to reproduce
 
 1. Clone the repository and open the project folder in R (the `Canada_mortgage_risk.Rproj` file opens it in RStudio).
@@ -90,6 +101,7 @@ Results from the first release are unchanged and remain available at tag `v1.0.0
 3. Download the CMHC mortgage delinquency Excel file from [CMHC download page URL] and save it as `data/raw/cmhc_delinquency.xlsx`.
 4. Run `source("R/00_run_all.R")`. Statistics Canada and Bank of Canada data download automatically. It takes about 1 minute.
 5. Render the report: `quarto render reports/report.qmd`.
+
 ## Repository structure
 
 ```
