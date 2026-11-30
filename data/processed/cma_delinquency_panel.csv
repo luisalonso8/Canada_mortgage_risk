@@ -1,0 +1,1783 @@
+cma,key,date,delinquency_rate
+St. John's,stjohns,2012-07-01,0.18
+St. John's,stjohns,2012-10-01,0.18
+St. John's,stjohns,2013-01-01,0.19
+St. John's,stjohns,2013-04-01,0.12
+St. John's,stjohns,2013-07-01,0.12
+St. John's,stjohns,2013-10-01,0.15
+St. John's,stjohns,2014-01-01,0.17
+St. John's,stjohns,2014-04-01,0.2
+St. John's,stjohns,2014-07-01,0.22
+St. John's,stjohns,2014-10-01,0.24
+St. John's,stjohns,2015-01-01,0.26
+St. John's,stjohns,2015-04-01,0.27
+St. John's,stjohns,2015-07-01,0.27
+St. John's,stjohns,2015-10-01,0.31
+St. John's,stjohns,2016-01-01,0.33
+St. John's,stjohns,2016-04-01,0.32
+St. John's,stjohns,2016-07-01,0.32
+St. John's,stjohns,2016-10-01,0.32
+St. John's,stjohns,2017-01-01,0.37
+St. John's,stjohns,2017-04-01,0.34
+St. John's,stjohns,2017-07-01,0.34
+St. John's,stjohns,2017-10-01,0.42
+St. John's,stjohns,2018-01-01,0.45
+St. John's,stjohns,2018-04-01,0.52
+St. John's,stjohns,2018-07-01,0.5
+St. John's,stjohns,2018-10-01,0.49
+St. John's,stjohns,2019-01-01,0.5
+St. John's,stjohns,2019-04-01,0.49
+St. John's,stjohns,2019-07-01,0.48
+St. John's,stjohns,2019-10-01,0.5
+St. John's,stjohns,2020-01-01,0.5
+St. John's,stjohns,2020-04-01,0.5
+St. John's,stjohns,2020-07-01,0.45
+St. John's,stjohns,2020-10-01,0.36
+St. John's,stjohns,2021-01-01,0.37
+St. John's,stjohns,2021-04-01,0.33
+St. John's,stjohns,2021-07-01,0.32
+St. John's,stjohns,2021-10-01,0.32
+St. John's,stjohns,2022-01-01,0.28
+St. John's,stjohns,2022-04-01,0.24
+St. John's,stjohns,2022-07-01,0.23
+St. John's,stjohns,2022-10-01,0.26
+St. John's,stjohns,2023-01-01,0.3
+St. John's,stjohns,2023-04-01,0.24
+St. John's,stjohns,2023-07-01,0.25
+St. John's,stjohns,2023-10-01,0.27
+St. John's,stjohns,2024-01-01,0.27
+St. John's,stjohns,2024-04-01,0.25
+St. John's,stjohns,2024-07-01,0.28
+St. John's,stjohns,2024-10-01,0.29
+St. John's,stjohns,2025-01-01,0.24
+St. John's,stjohns,2025-04-01,0.22
+St. John's,stjohns,2025-07-01,0.2
+St. John's,stjohns,2025-10-01,0.21
+Halifax,halifax,2012-07-01,0.37
+Halifax,halifax,2012-10-01,0.36
+Halifax,halifax,2013-01-01,0.36
+Halifax,halifax,2013-04-01,0.37
+Halifax,halifax,2013-07-01,0.38
+Halifax,halifax,2013-10-01,0.44
+Halifax,halifax,2014-01-01,0.43
+Halifax,halifax,2014-04-01,0.47
+Halifax,halifax,2014-07-01,0.47
+Halifax,halifax,2014-10-01,0.49
+Halifax,halifax,2015-01-01,0.49
+Halifax,halifax,2015-04-01,0.49
+Halifax,halifax,2015-07-01,0.5
+Halifax,halifax,2015-10-01,0.49
+Halifax,halifax,2016-01-01,0.51
+Halifax,halifax,2016-04-01,0.54
+Halifax,halifax,2016-07-01,0.54
+Halifax,halifax,2016-10-01,0.54
+Halifax,halifax,2017-01-01,0.5
+Halifax,halifax,2017-04-01,0.47
+Halifax,halifax,2017-07-01,0.47
+Halifax,halifax,2017-10-01,0.44
+Halifax,halifax,2018-01-01,0.48
+Halifax,halifax,2018-04-01,0.45
+Halifax,halifax,2018-07-01,0.41
+Halifax,halifax,2018-10-01,0.39
+Halifax,halifax,2019-01-01,0.37
+Halifax,halifax,2019-04-01,0.35
+Halifax,halifax,2019-07-01,0.35
+Halifax,halifax,2019-10-01,0.34
+Halifax,halifax,2020-01-01,0.29
+Halifax,halifax,2020-04-01,0.29
+Halifax,halifax,2020-07-01,0.3
+Halifax,halifax,2020-10-01,0.24
+Halifax,halifax,2021-01-01,0.23
+Halifax,halifax,2021-04-01,0.21
+Halifax,halifax,2021-07-01,0.19
+Halifax,halifax,2021-10-01,0.16
+Halifax,halifax,2022-01-01,0.14
+Halifax,halifax,2022-04-01,0.13
+Halifax,halifax,2022-07-01,0.14
+Halifax,halifax,2022-10-01,0.12
+Halifax,halifax,2023-01-01,0.12
+Halifax,halifax,2023-04-01,0.11
+Halifax,halifax,2023-07-01,0.11
+Halifax,halifax,2023-10-01,0.13
+Halifax,halifax,2024-01-01,0.14
+Halifax,halifax,2024-04-01,0.15
+Halifax,halifax,2024-07-01,0.18
+Halifax,halifax,2024-10-01,0.18
+Halifax,halifax,2025-01-01,0.18
+Halifax,halifax,2025-04-01,0.16
+Halifax,halifax,2025-07-01,0.16
+Halifax,halifax,2025-10-01,0.16
+Moncton,moncton,2012-07-01,0.64
+Moncton,moncton,2012-10-01,0.64
+Moncton,moncton,2013-01-01,0.67
+Moncton,moncton,2013-04-01,0.53
+Moncton,moncton,2013-07-01,0.57
+Moncton,moncton,2013-10-01,0.65
+Moncton,moncton,2014-01-01,0.69
+Moncton,moncton,2014-04-01,0.59
+Moncton,moncton,2014-07-01,0.68
+Moncton,moncton,2014-10-01,0.7
+Moncton,moncton,2015-01-01,0.74
+Moncton,moncton,2015-04-01,0.82
+Moncton,moncton,2015-07-01,0.8
+Moncton,moncton,2015-10-01,0.83
+Moncton,moncton,2016-01-01,0.87
+Moncton,moncton,2016-04-01,0.85
+Moncton,moncton,2016-07-01,0.84
+Moncton,moncton,2016-10-01,0.71
+Moncton,moncton,2017-01-01,0.7
+Moncton,moncton,2017-04-01,0.73
+Moncton,moncton,2017-07-01,0.71
+Moncton,moncton,2017-10-01,0.63
+Moncton,moncton,2018-01-01,0.61
+Moncton,moncton,2018-04-01,0.59
+Moncton,moncton,2018-07-01,0.61
+Moncton,moncton,2018-10-01,0.61
+Moncton,moncton,2019-01-01,0.61
+Moncton,moncton,2019-04-01,0.5
+Moncton,moncton,2019-07-01,0.5
+Moncton,moncton,2019-10-01,0.48
+Moncton,moncton,2020-01-01,0.45
+Moncton,moncton,2020-04-01,0.43
+Moncton,moncton,2020-07-01,0.41
+Moncton,moncton,2020-10-01,0.36
+Moncton,moncton,2021-01-01,0.33
+Moncton,moncton,2021-04-01,0.29
+Moncton,moncton,2021-07-01,0.21
+Moncton,moncton,2021-10-01,0.19
+Moncton,moncton,2022-01-01,0.19
+Moncton,moncton,2022-04-01,0.15
+Moncton,moncton,2022-07-01,0.16
+Moncton,moncton,2022-10-01,0.15
+Moncton,moncton,2023-01-01,0.13
+Moncton,moncton,2023-04-01,0.11
+Moncton,moncton,2023-07-01,0.16
+Moncton,moncton,2023-10-01,0.21
+Moncton,moncton,2024-01-01,0.25
+Moncton,moncton,2024-04-01,0.26
+Moncton,moncton,2024-07-01,0.23
+Moncton,moncton,2024-10-01,0.18
+Moncton,moncton,2025-01-01,0.17
+Moncton,moncton,2025-04-01,0.16
+Moncton,moncton,2025-07-01,0.19
+Moncton,moncton,2025-10-01,0.21
+Saint John,saintjohn,2012-07-01,0.5
+Saint John,saintjohn,2012-10-01,0.5
+Saint John,saintjohn,2013-01-01,0.56
+Saint John,saintjohn,2013-04-01,0.65
+Saint John,saintjohn,2013-07-01,0.62
+Saint John,saintjohn,2013-10-01,0.8
+Saint John,saintjohn,2014-01-01,0.76
+Saint John,saintjohn,2014-04-01,0.87
+Saint John,saintjohn,2014-07-01,0.86
+Saint John,saintjohn,2014-10-01,0.75
+Saint John,saintjohn,2015-01-01,0.83
+Saint John,saintjohn,2015-04-01,0.85
+Saint John,saintjohn,2015-07-01,0.83
+Saint John,saintjohn,2015-10-01,0.85
+Saint John,saintjohn,2016-01-01,0.88
+Saint John,saintjohn,2016-04-01,0.76
+Saint John,saintjohn,2016-07-01,0.79
+Saint John,saintjohn,2016-10-01,0.86
+Saint John,saintjohn,2017-01-01,0.72
+Saint John,saintjohn,2017-04-01,0.76
+Saint John,saintjohn,2017-07-01,0.73
+Saint John,saintjohn,2017-10-01,0.72
+Saint John,saintjohn,2018-01-01,0.68
+Saint John,saintjohn,2018-04-01,0.65
+Saint John,saintjohn,2018-07-01,0.58
+Saint John,saintjohn,2018-10-01,0.6
+Saint John,saintjohn,2019-01-01,0.55
+Saint John,saintjohn,2019-04-01,0.55
+Saint John,saintjohn,2019-07-01,0.53
+Saint John,saintjohn,2019-10-01,0.51
+Saint John,saintjohn,2020-01-01,0.52
+Saint John,saintjohn,2020-04-01,0.5
+Saint John,saintjohn,2020-07-01,0.43
+Saint John,saintjohn,2020-10-01,0.34
+Saint John,saintjohn,2021-01-01,0.36
+Saint John,saintjohn,2021-04-01,0.33
+Saint John,saintjohn,2021-07-01,0.25
+Saint John,saintjohn,2021-10-01,0.18
+Saint John,saintjohn,2022-01-01,0.22
+Saint John,saintjohn,2022-04-01,0.2
+Saint John,saintjohn,2022-07-01,0.17
+Saint John,saintjohn,2022-10-01,0.22
+Saint John,saintjohn,2023-01-01,0.18
+Saint John,saintjohn,2023-04-01,0.19
+Saint John,saintjohn,2023-07-01,0.15
+Saint John,saintjohn,2023-10-01,0.17
+Saint John,saintjohn,2024-01-01,0.17
+Saint John,saintjohn,2024-04-01,0.17
+Saint John,saintjohn,2024-07-01,0.19
+Saint John,saintjohn,2024-10-01,0.24
+Saint John,saintjohn,2025-01-01,0.2
+Saint John,saintjohn,2025-04-01,0.16
+Saint John,saintjohn,2025-07-01,0.2
+Saint John,saintjohn,2025-10-01,0.21
+Saguenay,saguenay,2012-07-01,0.22
+Saguenay,saguenay,2012-10-01,0.22
+Saguenay,saguenay,2013-01-01,0.23
+Saguenay,saguenay,2013-04-01,0.21
+Saguenay,saguenay,2013-07-01,0.24
+Saguenay,saguenay,2013-10-01,0.23
+Saguenay,saguenay,2014-01-01,0.22
+Saguenay,saguenay,2014-04-01,0.26
+Saguenay,saguenay,2014-07-01,0.26
+Saguenay,saguenay,2014-10-01,0.31
+Saguenay,saguenay,2015-01-01,0.36
+Saguenay,saguenay,2015-04-01,0.33
+Saguenay,saguenay,2015-07-01,0.34
+Saguenay,saguenay,2015-10-01,0.41
+Saguenay,saguenay,2016-01-01,0.47
+Saguenay,saguenay,2016-04-01,0.5
+Saguenay,saguenay,2016-07-01,0.49
+Saguenay,saguenay,2016-10-01,0.5
+Saguenay,saguenay,2017-01-01,0.49
+Saguenay,saguenay,2017-04-01,0.49
+Saguenay,saguenay,2017-07-01,0.51
+Saguenay,saguenay,2017-10-01,0.43
+Saguenay,saguenay,2018-01-01,0.4
+Saguenay,saguenay,2018-04-01,0.45
+Saguenay,saguenay,2018-07-01,0.46
+Saguenay,saguenay,2018-10-01,0.48
+Saguenay,saguenay,2019-01-01,0.45
+Saguenay,saguenay,2019-04-01,0.46
+Saguenay,saguenay,2019-07-01,0.47
+Saguenay,saguenay,2019-10-01,0.5
+Saguenay,saguenay,2020-01-01,0.49
+Saguenay,saguenay,2020-04-01,0.45
+Saguenay,saguenay,2020-07-01,0.48
+Saguenay,saguenay,2020-10-01,0.34
+Saguenay,saguenay,2021-01-01,0.35
+Saguenay,saguenay,2021-04-01,0.33
+Saguenay,saguenay,2021-07-01,0.31
+Saguenay,saguenay,2021-10-01,0.31
+Saguenay,saguenay,2022-01-01,0.27
+Saguenay,saguenay,2022-04-01,0.26
+Saguenay,saguenay,2022-07-01,0.21
+Saguenay,saguenay,2022-10-01,0.18
+Saguenay,saguenay,2023-01-01,0.17
+Saguenay,saguenay,2023-04-01,0.14
+Saguenay,saguenay,2023-07-01,0.15
+Saguenay,saguenay,2023-10-01,0.21
+Saguenay,saguenay,2024-01-01,0.18
+Saguenay,saguenay,2024-04-01,0.18
+Saguenay,saguenay,2024-07-01,0.2
+Saguenay,saguenay,2024-10-01,0.22
+Saguenay,saguenay,2025-01-01,0.23
+Saguenay,saguenay,2025-04-01,0.2
+Saguenay,saguenay,2025-07-01,0.21
+Saguenay,saguenay,2025-10-01,0.21
+Québec City,quebec,2012-07-01,0.14
+Québec City,quebec,2012-10-01,0.15
+Québec City,quebec,2013-01-01,0.16
+Québec City,quebec,2013-04-01,0.15
+Québec City,quebec,2013-07-01,0.16
+Québec City,quebec,2013-10-01,0.18
+Québec City,quebec,2014-01-01,0.18
+Québec City,quebec,2014-04-01,0.2
+Québec City,quebec,2014-07-01,0.19
+Québec City,quebec,2014-10-01,0.23
+Québec City,quebec,2015-01-01,0.24
+Québec City,quebec,2015-04-01,0.24
+Québec City,quebec,2015-07-01,0.23
+Québec City,quebec,2015-10-01,0.23
+Québec City,quebec,2016-01-01,0.25
+Québec City,quebec,2016-04-01,0.25
+Québec City,quebec,2016-07-01,0.25
+Québec City,quebec,2016-10-01,0.24
+Québec City,quebec,2017-01-01,0.24
+Québec City,quebec,2017-04-01,0.25
+Québec City,quebec,2017-07-01,0.25
+Québec City,quebec,2017-10-01,0.25
+Québec City,quebec,2018-01-01,0.22
+Québec City,quebec,2018-04-01,0.25
+Québec City,quebec,2018-07-01,0.24
+Québec City,quebec,2018-10-01,0.3
+Québec City,quebec,2019-01-01,0.28
+Québec City,quebec,2019-04-01,0.28
+Québec City,quebec,2019-07-01,0.27
+Québec City,quebec,2019-10-01,0.28
+Québec City,quebec,2020-01-01,0.28
+Québec City,quebec,2020-04-01,0.27
+Québec City,quebec,2020-07-01,0.3
+Québec City,quebec,2020-10-01,0.25
+Québec City,quebec,2021-01-01,0.24
+Québec City,quebec,2021-04-01,0.22
+Québec City,quebec,2021-07-01,0.2
+Québec City,quebec,2021-10-01,0.19
+Québec City,quebec,2022-01-01,0.17
+Québec City,quebec,2022-04-01,0.15
+Québec City,quebec,2022-07-01,0.12
+Québec City,quebec,2022-10-01,0.1
+Québec City,quebec,2023-01-01,0.11
+Québec City,quebec,2023-04-01,0.11
+Québec City,quebec,2023-07-01,0.11
+Québec City,quebec,2023-10-01,0.12
+Québec City,quebec,2024-01-01,0.12
+Québec City,quebec,2024-04-01,0.14
+Québec City,quebec,2024-07-01,0.13
+Québec City,quebec,2024-10-01,0.14
+Québec City,quebec,2025-01-01,0.13
+Québec City,quebec,2025-04-01,0.11
+Québec City,quebec,2025-07-01,0.11
+Québec City,quebec,2025-10-01,0.11
+Sherbrooke,sherbrooke,2012-07-01,0.31
+Sherbrooke,sherbrooke,2012-10-01,0.29
+Sherbrooke,sherbrooke,2013-01-01,0.28
+Sherbrooke,sherbrooke,2013-04-01,0.3
+Sherbrooke,sherbrooke,2013-07-01,0.27
+Sherbrooke,sherbrooke,2013-10-01,0.31
+Sherbrooke,sherbrooke,2014-01-01,0.3
+Sherbrooke,sherbrooke,2014-04-01,0.33
+Sherbrooke,sherbrooke,2014-07-01,0.38
+Sherbrooke,sherbrooke,2014-10-01,0.39
+Sherbrooke,sherbrooke,2015-01-01,0.4
+Sherbrooke,sherbrooke,2015-04-01,0.36
+Sherbrooke,sherbrooke,2015-07-01,0.38
+Sherbrooke,sherbrooke,2015-10-01,0.35
+Sherbrooke,sherbrooke,2016-01-01,0.43
+Sherbrooke,sherbrooke,2016-04-01,0.5
+Sherbrooke,sherbrooke,2016-07-01,0.47
+Sherbrooke,sherbrooke,2016-10-01,0.43
+Sherbrooke,sherbrooke,2017-01-01,0.38
+Sherbrooke,sherbrooke,2017-04-01,0.37
+Sherbrooke,sherbrooke,2017-07-01,0.34
+Sherbrooke,sherbrooke,2017-10-01,0.34
+Sherbrooke,sherbrooke,2018-01-01,0.33
+Sherbrooke,sherbrooke,2018-04-01,0.33
+Sherbrooke,sherbrooke,2018-07-01,0.37
+Sherbrooke,sherbrooke,2018-10-01,0.37
+Sherbrooke,sherbrooke,2019-01-01,0.36
+Sherbrooke,sherbrooke,2019-04-01,0.32
+Sherbrooke,sherbrooke,2019-07-01,0.29
+Sherbrooke,sherbrooke,2019-10-01,0.3
+Sherbrooke,sherbrooke,2020-01-01,0.32
+Sherbrooke,sherbrooke,2020-04-01,0.3
+Sherbrooke,sherbrooke,2020-07-01,0.32
+Sherbrooke,sherbrooke,2020-10-01,0.29
+Sherbrooke,sherbrooke,2021-01-01,0.27
+Sherbrooke,sherbrooke,2021-04-01,0.25
+Sherbrooke,sherbrooke,2021-07-01,0.22
+Sherbrooke,sherbrooke,2021-10-01,0.17
+Sherbrooke,sherbrooke,2022-01-01,0.13
+Sherbrooke,sherbrooke,2022-04-01,0.13
+Sherbrooke,sherbrooke,2022-07-01,0.11
+Sherbrooke,sherbrooke,2022-10-01,0.09
+Sherbrooke,sherbrooke,2023-01-01,0.1
+Sherbrooke,sherbrooke,2023-04-01,0.1
+Sherbrooke,sherbrooke,2023-07-01,0.08
+Sherbrooke,sherbrooke,2023-10-01,0.08
+Sherbrooke,sherbrooke,2024-01-01,0.08
+Sherbrooke,sherbrooke,2024-04-01,0.13
+Sherbrooke,sherbrooke,2024-07-01,0.1
+Sherbrooke,sherbrooke,2024-10-01,0.12
+Sherbrooke,sherbrooke,2025-01-01,0.1
+Sherbrooke,sherbrooke,2025-04-01,0.11
+Sherbrooke,sherbrooke,2025-07-01,0.12
+Sherbrooke,sherbrooke,2025-10-01,0.13
+Trois-Riviéres,troisrivieres,2012-07-01,0.37
+Trois-Riviéres,troisrivieres,2012-10-01,0.34
+Trois-Riviéres,troisrivieres,2013-01-01,0.34
+Trois-Riviéres,troisrivieres,2013-04-01,0.33
+Trois-Riviéres,troisrivieres,2013-07-01,0.36
+Trois-Riviéres,troisrivieres,2013-10-01,0.43
+Trois-Riviéres,troisrivieres,2014-01-01,0.38
+Trois-Riviéres,troisrivieres,2014-04-01,0.39
+Trois-Riviéres,troisrivieres,2014-07-01,0.39
+Trois-Riviéres,troisrivieres,2014-10-01,0.39
+Trois-Riviéres,troisrivieres,2015-01-01,0.46
+Trois-Riviéres,troisrivieres,2015-04-01,0.42
+Trois-Riviéres,troisrivieres,2015-07-01,0.45
+Trois-Riviéres,troisrivieres,2015-10-01,0.51
+Trois-Riviéres,troisrivieres,2016-01-01,0.59
+Trois-Riviéres,troisrivieres,2016-04-01,0.64
+Trois-Riviéres,troisrivieres,2016-07-01,0.67
+Trois-Riviéres,troisrivieres,2016-10-01,0.59
+Trois-Riviéres,troisrivieres,2017-01-01,0.61
+Trois-Riviéres,troisrivieres,2017-04-01,0.56
+Trois-Riviéres,troisrivieres,2017-07-01,0.51
+Trois-Riviéres,troisrivieres,2017-10-01,0.42
+Trois-Riviéres,troisrivieres,2018-01-01,0.47
+Trois-Riviéres,troisrivieres,2018-04-01,0.47
+Trois-Riviéres,troisrivieres,2018-07-01,0.48
+Trois-Riviéres,troisrivieres,2018-10-01,0.5
+Trois-Riviéres,troisrivieres,2019-01-01,0.52
+Trois-Riviéres,troisrivieres,2019-04-01,0.43
+Trois-Riviéres,troisrivieres,2019-07-01,0.44
+Trois-Riviéres,troisrivieres,2019-10-01,0.45
+Trois-Riviéres,troisrivieres,2020-01-01,0.43
+Trois-Riviéres,troisrivieres,2020-04-01,0.37
+Trois-Riviéres,troisrivieres,2020-07-01,0.39
+Trois-Riviéres,troisrivieres,2020-10-01,0.3
+Trois-Riviéres,troisrivieres,2021-01-01,0.3
+Trois-Riviéres,troisrivieres,2021-04-01,0.3
+Trois-Riviéres,troisrivieres,2021-07-01,0.3
+Trois-Riviéres,troisrivieres,2021-10-01,0.26
+Trois-Riviéres,troisrivieres,2022-01-01,0.2
+Trois-Riviéres,troisrivieres,2022-04-01,0.17
+Trois-Riviéres,troisrivieres,2022-07-01,0.14
+Trois-Riviéres,troisrivieres,2022-10-01,0.13
+Trois-Riviéres,troisrivieres,2023-01-01,0.1
+Trois-Riviéres,troisrivieres,2023-04-01,0.09
+Trois-Riviéres,troisrivieres,2023-07-01,0.12
+Trois-Riviéres,troisrivieres,2023-10-01,0.13
+Trois-Riviéres,troisrivieres,2024-01-01,0.14
+Trois-Riviéres,troisrivieres,2024-04-01,0.17
+Trois-Riviéres,troisrivieres,2024-07-01,0.15
+Trois-Riviéres,troisrivieres,2024-10-01,0.13
+Trois-Riviéres,troisrivieres,2025-01-01,0.15
+Trois-Riviéres,troisrivieres,2025-04-01,0.09
+Trois-Riviéres,troisrivieres,2025-07-01,0.11
+Trois-Riviéres,troisrivieres,2025-10-01,0.13
+Montréal,montreal,2012-07-01,0.33
+Montréal,montreal,2012-10-01,0.33
+Montréal,montreal,2013-01-01,0.35
+Montréal,montreal,2013-04-01,0.33
+Montréal,montreal,2013-07-01,0.32
+Montréal,montreal,2013-10-01,0.33
+Montréal,montreal,2014-01-01,0.35
+Montréal,montreal,2014-04-01,0.34
+Montréal,montreal,2014-07-01,0.35
+Montréal,montreal,2014-10-01,0.37
+Montréal,montreal,2015-01-01,0.39
+Montréal,montreal,2015-04-01,0.38
+Montréal,montreal,2015-07-01,0.38
+Montréal,montreal,2015-10-01,0.39
+Montréal,montreal,2016-01-01,0.4
+Montréal,montreal,2016-04-01,0.38
+Montréal,montreal,2016-07-01,0.37
+Montréal,montreal,2016-10-01,0.34
+Montréal,montreal,2017-01-01,0.35
+Montréal,montreal,2017-04-01,0.34
+Montréal,montreal,2017-07-01,0.31
+Montréal,montreal,2017-10-01,0.28
+Montréal,montreal,2018-01-01,0.29
+Montréal,montreal,2018-04-01,0.29
+Montréal,montreal,2018-07-01,0.29
+Montréal,montreal,2018-10-01,0.31
+Montréal,montreal,2019-01-01,0.3
+Montréal,montreal,2019-04-01,0.28
+Montréal,montreal,2019-07-01,0.28
+Montréal,montreal,2019-10-01,0.27
+Montréal,montreal,2020-01-01,0.26
+Montréal,montreal,2020-04-01,0.24
+Montréal,montreal,2020-07-01,0.25
+Montréal,montreal,2020-10-01,0.2
+Montréal,montreal,2021-01-01,0.19
+Montréal,montreal,2021-04-01,0.16
+Montréal,montreal,2021-07-01,0.15
+Montréal,montreal,2021-10-01,0.13
+Montréal,montreal,2022-01-01,0.12
+Montréal,montreal,2022-04-01,0.1
+Montréal,montreal,2022-07-01,0.09
+Montréal,montreal,2022-10-01,0.1
+Montréal,montreal,2023-01-01,0.09
+Montréal,montreal,2023-04-01,0.1
+Montréal,montreal,2023-07-01,0.1
+Montréal,montreal,2023-10-01,0.13
+Montréal,montreal,2024-01-01,0.15
+Montréal,montreal,2024-04-01,0.15
+Montréal,montreal,2024-07-01,0.15
+Montréal,montreal,2024-10-01,0.16
+Montréal,montreal,2025-01-01,0.17
+Montréal,montreal,2025-04-01,0.16
+Montréal,montreal,2025-07-01,0.16
+Montréal,montreal,2025-10-01,0.16
+Ottawa-Gatineau,ottawagatineau,2012-07-01,0.21
+Ottawa-Gatineau,ottawagatineau,2012-10-01,0.22
+Ottawa-Gatineau,ottawagatineau,2013-01-01,0.22
+Ottawa-Gatineau,ottawagatineau,2013-04-01,0.24
+Ottawa-Gatineau,ottawagatineau,2013-07-01,0.24
+Ottawa-Gatineau,ottawagatineau,2013-10-01,0.25
+Ottawa-Gatineau,ottawagatineau,2014-01-01,0.27
+Ottawa-Gatineau,ottawagatineau,2014-04-01,0.27
+Ottawa-Gatineau,ottawagatineau,2014-07-01,0.27
+Ottawa-Gatineau,ottawagatineau,2014-10-01,0.29
+Ottawa-Gatineau,ottawagatineau,2015-01-01,0.32
+Ottawa-Gatineau,ottawagatineau,2015-04-01,0.3
+Ottawa-Gatineau,ottawagatineau,2015-07-01,0.3
+Ottawa-Gatineau,ottawagatineau,2015-10-01,0.31
+Ottawa-Gatineau,ottawagatineau,2016-01-01,0.32
+Ottawa-Gatineau,ottawagatineau,2016-04-01,0.31
+Ottawa-Gatineau,ottawagatineau,2016-07-01,0.3
+Ottawa-Gatineau,ottawagatineau,2016-10-01,0.3
+Ottawa-Gatineau,ottawagatineau,2017-01-01,0.3
+Ottawa-Gatineau,ottawagatineau,2017-04-01,0.29
+Ottawa-Gatineau,ottawagatineau,2017-07-01,0.28
+Ottawa-Gatineau,ottawagatineau,2017-10-01,0.27
+Ottawa-Gatineau,ottawagatineau,2018-01-01,0.26
+Ottawa-Gatineau,ottawagatineau,2018-04-01,0.25
+Ottawa-Gatineau,ottawagatineau,2018-07-01,0.24
+Ottawa-Gatineau,ottawagatineau,2018-10-01,0.26
+Ottawa-Gatineau,ottawagatineau,2019-01-01,0.24
+Ottawa-Gatineau,ottawagatineau,2019-04-01,0.23
+Ottawa-Gatineau,ottawagatineau,2019-07-01,0.22
+Ottawa-Gatineau,ottawagatineau,2019-10-01,0.21
+Ottawa-Gatineau,ottawagatineau,2020-01-01,0.2
+Ottawa-Gatineau,ottawagatineau,2020-04-01,0.19
+Ottawa-Gatineau,ottawagatineau,2020-07-01,0.19
+Ottawa-Gatineau,ottawagatineau,2020-10-01,0.16
+Ottawa-Gatineau,ottawagatineau,2021-01-01,0.15
+Ottawa-Gatineau,ottawagatineau,2021-04-01,0.13
+Ottawa-Gatineau,ottawagatineau,2021-07-01,0.1
+Ottawa-Gatineau,ottawagatineau,2021-10-01,0.1
+Ottawa-Gatineau,ottawagatineau,2022-01-01,0.09
+Ottawa-Gatineau,ottawagatineau,2022-04-01,0.08
+Ottawa-Gatineau,ottawagatineau,2022-07-01,0.07
+Ottawa-Gatineau,ottawagatineau,2022-10-01,0.08
+Ottawa-Gatineau,ottawagatineau,2023-01-01,0.09
+Ottawa-Gatineau,ottawagatineau,2023-04-01,0.09
+Ottawa-Gatineau,ottawagatineau,2023-07-01,0.09
+Ottawa-Gatineau,ottawagatineau,2023-10-01,0.11
+Ottawa-Gatineau,ottawagatineau,2024-01-01,0.11
+Ottawa-Gatineau,ottawagatineau,2024-04-01,0.12
+Ottawa-Gatineau,ottawagatineau,2024-07-01,0.14
+Ottawa-Gatineau,ottawagatineau,2024-10-01,0.15
+Ottawa-Gatineau,ottawagatineau,2025-01-01,0.16
+Ottawa-Gatineau,ottawagatineau,2025-04-01,0.16
+Ottawa-Gatineau,ottawagatineau,2025-07-01,0.15
+Ottawa-Gatineau,ottawagatineau,2025-10-01,0.16
+Kingston,kingston,2012-07-01,0.31
+Kingston,kingston,2012-10-01,0.28
+Kingston,kingston,2013-01-01,0.32
+Kingston,kingston,2013-04-01,0.33
+Kingston,kingston,2013-07-01,0.29
+Kingston,kingston,2013-10-01,0.28
+Kingston,kingston,2014-01-01,0.26
+Kingston,kingston,2014-04-01,0.29
+Kingston,kingston,2014-07-01,0.36
+Kingston,kingston,2014-10-01,0.36
+Kingston,kingston,2015-01-01,0.37
+Kingston,kingston,2015-04-01,0.35
+Kingston,kingston,2015-07-01,0.34
+Kingston,kingston,2015-10-01,0.31
+Kingston,kingston,2016-01-01,0.32
+Kingston,kingston,2016-04-01,0.3
+Kingston,kingston,2016-07-01,0.28
+Kingston,kingston,2016-10-01,0.28
+Kingston,kingston,2017-01-01,0.28
+Kingston,kingston,2017-04-01,0.27
+Kingston,kingston,2017-07-01,0.19
+Kingston,kingston,2017-10-01,0.19
+Kingston,kingston,2018-01-01,0.2
+Kingston,kingston,2018-04-01,0.18
+Kingston,kingston,2018-07-01,0.15
+Kingston,kingston,2018-10-01,0.19
+Kingston,kingston,2019-01-01,0.18
+Kingston,kingston,2019-04-01,0.21
+Kingston,kingston,2019-07-01,0.18
+Kingston,kingston,2019-10-01,0.17
+Kingston,kingston,2020-01-01,0.19
+Kingston,kingston,2020-04-01,0.17
+Kingston,kingston,2020-07-01,0.17
+Kingston,kingston,2020-10-01,0.18
+Kingston,kingston,2021-01-01,0.16
+Kingston,kingston,2021-04-01,0.11
+Kingston,kingston,2021-07-01,0.06
+Kingston,kingston,2021-10-01,0.06
+Kingston,kingston,2022-01-01,0.07
+Kingston,kingston,2022-04-01,0.08
+Kingston,kingston,2022-07-01,0.07
+Kingston,kingston,2022-10-01,0.08
+Kingston,kingston,2023-01-01,0.09
+Kingston,kingston,2023-04-01,0.09
+Kingston,kingston,2023-07-01,0.09
+Kingston,kingston,2023-10-01,0.11
+Kingston,kingston,2024-01-01,0.14
+Kingston,kingston,2024-04-01,0.17
+Kingston,kingston,2024-07-01,0.14
+Kingston,kingston,2024-10-01,0.14
+Kingston,kingston,2025-01-01,0.16
+Kingston,kingston,2025-04-01,0.14
+Kingston,kingston,2025-07-01,0.16
+Kingston,kingston,2025-10-01,0.18
+Peterborough,peterborough,2012-07-01,0.41
+Peterborough,peterborough,2012-10-01,0.38
+Peterborough,peterborough,2013-01-01,0.37
+Peterborough,peterborough,2013-04-01,0.31
+Peterborough,peterborough,2013-07-01,0.26
+Peterborough,peterborough,2013-10-01,0.27
+Peterborough,peterborough,2014-01-01,0.31
+Peterborough,peterborough,2014-04-01,0.32
+Peterborough,peterborough,2014-07-01,0.3
+Peterborough,peterborough,2014-10-01,0.28
+Peterborough,peterborough,2015-01-01,0.3
+Peterborough,peterborough,2015-04-01,0.24
+Peterborough,peterborough,2015-07-01,0.24
+Peterborough,peterborough,2015-10-01,0.21
+Peterborough,peterborough,2016-01-01,0.21
+Peterborough,peterborough,2016-04-01,0.24
+Peterborough,peterborough,2016-07-01,0.23
+Peterborough,peterborough,2016-10-01,0.2
+Peterborough,peterborough,2017-01-01,0.2
+Peterborough,peterborough,2017-04-01,0.14
+Peterborough,peterborough,2017-07-01,0.14
+Peterborough,peterborough,2017-10-01,0.15
+Peterborough,peterborough,2018-01-01,0.18
+Peterborough,peterborough,2018-04-01,0.15
+Peterborough,peterborough,2018-07-01,0.12
+Peterborough,peterborough,2018-10-01,0.09
+Peterborough,peterborough,2019-01-01,0.11
+Peterborough,peterborough,2019-04-01,0.12
+Peterborough,peterborough,2019-07-01,0.1
+Peterborough,peterborough,2019-10-01,0.14
+Peterborough,peterborough,2020-01-01,0.09
+Peterborough,peterborough,2020-04-01,0.13
+Peterborough,peterborough,2020-07-01,0.14
+Peterborough,peterborough,2020-10-01,0.12
+Peterborough,peterborough,2021-01-01,0.13
+Peterborough,peterborough,2021-04-01,0.13
+Peterborough,peterborough,2021-07-01,0.09
+Peterborough,peterborough,2021-10-01,0.1
+Peterborough,peterborough,2022-01-01,0.07
+Peterborough,peterborough,2022-04-01,0.06
+Peterborough,peterborough,2022-07-01,0.1
+Peterborough,peterborough,2022-10-01,0.09
+Peterborough,peterborough,2023-01-01,0.1
+Peterborough,peterborough,2023-04-01,0.09
+Peterborough,peterborough,2023-07-01,0.09
+Peterborough,peterborough,2023-10-01,0.13
+Peterborough,peterborough,2024-01-01,0.15
+Peterborough,peterborough,2024-04-01,0.15
+Peterborough,peterborough,2024-07-01,0.19
+Peterborough,peterborough,2024-10-01,0.19
+Peterborough,peterborough,2025-01-01,0.21
+Peterborough,peterborough,2025-04-01,0.19
+Peterborough,peterborough,2025-07-01,0.2
+Peterborough,peterborough,2025-10-01,0.25
+Oshawa,oshawa,2012-07-01,0.37
+Oshawa,oshawa,2012-10-01,0.32
+Oshawa,oshawa,2013-01-01,0.27
+Oshawa,oshawa,2013-04-01,0.26
+Oshawa,oshawa,2013-07-01,0.26
+Oshawa,oshawa,2013-10-01,0.27
+Oshawa,oshawa,2014-01-01,0.25
+Oshawa,oshawa,2014-04-01,0.24
+Oshawa,oshawa,2014-07-01,0.24
+Oshawa,oshawa,2014-10-01,0.21
+Oshawa,oshawa,2015-01-01,0.23
+Oshawa,oshawa,2015-04-01,0.18
+Oshawa,oshawa,2015-07-01,0.21
+Oshawa,oshawa,2015-10-01,0.18
+Oshawa,oshawa,2016-01-01,0.17
+Oshawa,oshawa,2016-04-01,0.14
+Oshawa,oshawa,2016-07-01,0.13
+Oshawa,oshawa,2016-10-01,0.14
+Oshawa,oshawa,2017-01-01,0.14
+Oshawa,oshawa,2017-04-01,0.13
+Oshawa,oshawa,2017-07-01,0.14
+Oshawa,oshawa,2017-10-01,0.15
+Oshawa,oshawa,2018-01-01,0.12
+Oshawa,oshawa,2018-04-01,0.1
+Oshawa,oshawa,2018-07-01,0.09
+Oshawa,oshawa,2018-10-01,0.13
+Oshawa,oshawa,2019-01-01,0.12
+Oshawa,oshawa,2019-04-01,0.12
+Oshawa,oshawa,2019-07-01,0.14
+Oshawa,oshawa,2019-10-01,0.13
+Oshawa,oshawa,2020-01-01,0.13
+Oshawa,oshawa,2020-04-01,0.14
+Oshawa,oshawa,2020-07-01,0.13
+Oshawa,oshawa,2020-10-01,0.12
+Oshawa,oshawa,2021-01-01,0.1
+Oshawa,oshawa,2021-04-01,0.07
+Oshawa,oshawa,2021-07-01,0.06
+Oshawa,oshawa,2021-10-01,0.06
+Oshawa,oshawa,2022-01-01,0.06
+Oshawa,oshawa,2022-04-01,0.06
+Oshawa,oshawa,2022-07-01,0.06
+Oshawa,oshawa,2022-10-01,0.08
+Oshawa,oshawa,2023-01-01,0.08
+Oshawa,oshawa,2023-04-01,0.08
+Oshawa,oshawa,2023-07-01,0.08
+Oshawa,oshawa,2023-10-01,0.13
+Oshawa,oshawa,2024-01-01,0.16
+Oshawa,oshawa,2024-04-01,0.17
+Oshawa,oshawa,2024-07-01,0.2
+Oshawa,oshawa,2024-10-01,0.24
+Oshawa,oshawa,2025-01-01,0.26
+Oshawa,oshawa,2025-04-01,0.24
+Oshawa,oshawa,2025-07-01,0.25
+Oshawa,oshawa,2025-10-01,0.29
+Toronto,toronto,2012-07-01,0.24
+Toronto,toronto,2012-10-01,0.23
+Toronto,toronto,2013-01-01,0.23
+Toronto,toronto,2013-04-01,0.21
+Toronto,toronto,2013-07-01,0.2
+Toronto,toronto,2013-10-01,0.2
+Toronto,toronto,2014-01-01,0.22
+Toronto,toronto,2014-04-01,0.19
+Toronto,toronto,2014-07-01,0.19
+Toronto,toronto,2014-10-01,0.18
+Toronto,toronto,2015-01-01,0.19
+Toronto,toronto,2015-04-01,0.16
+Toronto,toronto,2015-07-01,0.15
+Toronto,toronto,2015-10-01,0.15
+Toronto,toronto,2016-01-01,0.15
+Toronto,toronto,2016-04-01,0.14
+Toronto,toronto,2016-07-01,0.13
+Toronto,toronto,2016-10-01,0.12
+Toronto,toronto,2017-01-01,0.11
+Toronto,toronto,2017-04-01,0.1
+Toronto,toronto,2017-07-01,0.09
+Toronto,toronto,2017-10-01,0.09
+Toronto,toronto,2018-01-01,0.09
+Toronto,toronto,2018-04-01,0.1
+Toronto,toronto,2018-07-01,0.1
+Toronto,toronto,2018-10-01,0.1
+Toronto,toronto,2019-01-01,0.1
+Toronto,toronto,2019-04-01,0.1
+Toronto,toronto,2019-07-01,0.11
+Toronto,toronto,2019-10-01,0.11
+Toronto,toronto,2020-01-01,0.11
+Toronto,toronto,2020-04-01,0.11
+Toronto,toronto,2020-07-01,0.12
+Toronto,toronto,2020-10-01,0.1
+Toronto,toronto,2021-01-01,0.1
+Toronto,toronto,2021-04-01,0.09
+Toronto,toronto,2021-07-01,0.08
+Toronto,toronto,2021-10-01,0.07
+Toronto,toronto,2022-01-01,0.07
+Toronto,toronto,2022-04-01,0.06
+Toronto,toronto,2022-07-01,0.06
+Toronto,toronto,2022-10-01,0.07
+Toronto,toronto,2023-01-01,0.08
+Toronto,toronto,2023-04-01,0.08
+Toronto,toronto,2023-07-01,0.1
+Toronto,toronto,2023-10-01,0.12
+Toronto,toronto,2024-01-01,0.14
+Toronto,toronto,2024-04-01,0.15
+Toronto,toronto,2024-07-01,0.17
+Toronto,toronto,2024-10-01,0.2
+Toronto,toronto,2025-01-01,0.23
+Toronto,toronto,2025-04-01,0.24
+Toronto,toronto,2025-07-01,0.26
+Toronto,toronto,2025-10-01,0.29
+Hamilton,hamilton,2012-07-01,0.29
+Hamilton,hamilton,2012-10-01,0.31
+Hamilton,hamilton,2013-01-01,0.3
+Hamilton,hamilton,2013-04-01,0.25
+Hamilton,hamilton,2013-07-01,0.26
+Hamilton,hamilton,2013-10-01,0.27
+Hamilton,hamilton,2014-01-01,0.29
+Hamilton,hamilton,2014-04-01,0.26
+Hamilton,hamilton,2014-07-01,0.25
+Hamilton,hamilton,2014-10-01,0.25
+Hamilton,hamilton,2015-01-01,0.25
+Hamilton,hamilton,2015-04-01,0.2
+Hamilton,hamilton,2015-07-01,0.18
+Hamilton,hamilton,2015-10-01,0.16
+Hamilton,hamilton,2016-01-01,0.18
+Hamilton,hamilton,2016-04-01,0.16
+Hamilton,hamilton,2016-07-01,0.15
+Hamilton,hamilton,2016-10-01,0.13
+Hamilton,hamilton,2017-01-01,0.13
+Hamilton,hamilton,2017-04-01,0.1
+Hamilton,hamilton,2017-07-01,0.1
+Hamilton,hamilton,2017-10-01,0.1
+Hamilton,hamilton,2018-01-01,0.09
+Hamilton,hamilton,2018-04-01,0.09
+Hamilton,hamilton,2018-07-01,0.09
+Hamilton,hamilton,2018-10-01,0.09
+Hamilton,hamilton,2019-01-01,0.09
+Hamilton,hamilton,2019-04-01,0.09
+Hamilton,hamilton,2019-07-01,0.08
+Hamilton,hamilton,2019-10-01,0.1
+Hamilton,hamilton,2020-01-01,0.1
+Hamilton,hamilton,2020-04-01,0.1
+Hamilton,hamilton,2020-07-01,0.11
+Hamilton,hamilton,2020-10-01,0.09
+Hamilton,hamilton,2021-01-01,0.1
+Hamilton,hamilton,2021-04-01,0.09
+Hamilton,hamilton,2021-07-01,0.07
+Hamilton,hamilton,2021-10-01,0.06
+Hamilton,hamilton,2022-01-01,0.05
+Hamilton,hamilton,2022-04-01,0.04
+Hamilton,hamilton,2022-07-01,0.05
+Hamilton,hamilton,2022-10-01,0.06
+Hamilton,hamilton,2023-01-01,0.06
+Hamilton,hamilton,2023-04-01,0.06
+Hamilton,hamilton,2023-07-01,0.08
+Hamilton,hamilton,2023-10-01,0.11
+Hamilton,hamilton,2024-01-01,0.11
+Hamilton,hamilton,2024-04-01,0.13
+Hamilton,hamilton,2024-07-01,0.15
+Hamilton,hamilton,2024-10-01,0.17
+Hamilton,hamilton,2025-01-01,0.18
+Hamilton,hamilton,2025-04-01,0.19
+Hamilton,hamilton,2025-07-01,0.21
+Hamilton,hamilton,2025-10-01,0.22
+St. Catharines-Niagara,stcatharinesniagara,2012-07-01,0.54
+St. Catharines-Niagara,stcatharinesniagara,2012-10-01,0.54
+St. Catharines-Niagara,stcatharinesniagara,2013-01-01,0.55
+St. Catharines-Niagara,stcatharinesniagara,2013-04-01,0.51
+St. Catharines-Niagara,stcatharinesniagara,2013-07-01,0.53
+St. Catharines-Niagara,stcatharinesniagara,2013-10-01,0.52
+St. Catharines-Niagara,stcatharinesniagara,2014-01-01,0.51
+St. Catharines-Niagara,stcatharinesniagara,2014-04-01,0.47
+St. Catharines-Niagara,stcatharinesniagara,2014-07-01,0.43
+St. Catharines-Niagara,stcatharinesniagara,2014-10-01,0.39
+St. Catharines-Niagara,stcatharinesniagara,2015-01-01,0.42
+St. Catharines-Niagara,stcatharinesniagara,2015-04-01,0.41
+St. Catharines-Niagara,stcatharinesniagara,2015-07-01,0.41
+St. Catharines-Niagara,stcatharinesniagara,2015-10-01,0.34
+St. Catharines-Niagara,stcatharinesniagara,2016-01-01,0.35
+St. Catharines-Niagara,stcatharinesniagara,2016-04-01,0.34
+St. Catharines-Niagara,stcatharinesniagara,2016-07-01,0.29
+St. Catharines-Niagara,stcatharinesniagara,2016-10-01,0.23
+St. Catharines-Niagara,stcatharinesniagara,2017-01-01,0.21
+St. Catharines-Niagara,stcatharinesniagara,2017-04-01,0.18
+St. Catharines-Niagara,stcatharinesniagara,2017-07-01,0.15
+St. Catharines-Niagara,stcatharinesniagara,2017-10-01,0.12
+St. Catharines-Niagara,stcatharinesniagara,2018-01-01,0.13
+St. Catharines-Niagara,stcatharinesniagara,2018-04-01,0.1
+St. Catharines-Niagara,stcatharinesniagara,2018-07-01,0.1
+St. Catharines-Niagara,stcatharinesniagara,2018-10-01,0.09
+St. Catharines-Niagara,stcatharinesniagara,2019-01-01,0.11
+St. Catharines-Niagara,stcatharinesniagara,2019-04-01,0.1
+St. Catharines-Niagara,stcatharinesniagara,2019-07-01,0.1
+St. Catharines-Niagara,stcatharinesniagara,2019-10-01,0.12
+St. Catharines-Niagara,stcatharinesniagara,2020-01-01,0.11
+St. Catharines-Niagara,stcatharinesniagara,2020-04-01,0.13
+St. Catharines-Niagara,stcatharinesniagara,2020-07-01,0.12
+St. Catharines-Niagara,stcatharinesniagara,2020-10-01,0.11
+St. Catharines-Niagara,stcatharinesniagara,2021-01-01,0.11
+St. Catharines-Niagara,stcatharinesniagara,2021-04-01,0.1
+St. Catharines-Niagara,stcatharinesniagara,2021-07-01,0.09
+St. Catharines-Niagara,stcatharinesniagara,2021-10-01,0.07
+St. Catharines-Niagara,stcatharinesniagara,2022-01-01,0.07
+St. Catharines-Niagara,stcatharinesniagara,2022-04-01,0.07
+St. Catharines-Niagara,stcatharinesniagara,2022-07-01,0.08
+St. Catharines-Niagara,stcatharinesniagara,2022-10-01,0.09
+St. Catharines-Niagara,stcatharinesniagara,2023-01-01,0.11
+St. Catharines-Niagara,stcatharinesniagara,2023-04-01,0.12
+St. Catharines-Niagara,stcatharinesniagara,2023-07-01,0.13
+St. Catharines-Niagara,stcatharinesniagara,2023-10-01,0.16
+St. Catharines-Niagara,stcatharinesniagara,2024-01-01,0.19
+St. Catharines-Niagara,stcatharinesniagara,2024-04-01,0.2
+St. Catharines-Niagara,stcatharinesniagara,2024-07-01,0.19
+St. Catharines-Niagara,stcatharinesniagara,2024-10-01,0.19
+St. Catharines-Niagara,stcatharinesniagara,2025-01-01,0.23
+St. Catharines-Niagara,stcatharinesniagara,2025-04-01,0.24
+St. Catharines-Niagara,stcatharinesniagara,2025-07-01,0.23
+St. Catharines-Niagara,stcatharinesniagara,2025-10-01,0.26
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2012-07-01,0.28
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2012-10-01,0.28
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2013-01-01,0.26
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2013-04-01,0.27
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2013-07-01,0.27
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2013-10-01,0.27
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2014-01-01,0.29
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2014-04-01,0.25
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2014-07-01,0.24
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2014-10-01,0.25
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2015-01-01,0.25
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2015-04-01,0.25
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2015-07-01,0.19
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2015-10-01,0.19
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2016-01-01,0.2
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2016-04-01,0.17
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2016-07-01,0.13
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2016-10-01,0.13
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2017-01-01,0.13
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2017-04-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2017-07-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2017-10-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2018-01-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2018-04-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2018-07-01,0.08
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2018-10-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2019-01-01,0.09
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2019-04-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2019-07-01,0.11
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2019-10-01,0.1
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2020-01-01,0.11
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2020-04-01,0.09
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2020-07-01,0.08
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2020-10-01,0.06
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2021-01-01,0.07
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2021-04-01,0.05
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2021-07-01,0.06
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2021-10-01,0.05
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2022-01-01,0.04
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2022-04-01,0.05
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2022-07-01,0.06
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2022-10-01,0.07
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2023-01-01,0.07
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2023-04-01,0.06
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2023-07-01,0.06
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2023-10-01,0.09
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2024-01-01,0.13
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2024-04-01,0.14
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2024-07-01,0.16
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2024-10-01,0.17
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2025-01-01,0.18
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2025-04-01,0.18
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2025-07-01,0.16
+Kitchener-Cambridge-Waterloo,kitchenercambridgewaterloo,2025-10-01,0.21
+Brantford,brantford,2012-07-01,0.42
+Brantford,brantford,2012-10-01,0.49
+Brantford,brantford,2013-01-01,0.43
+Brantford,brantford,2013-04-01,0.44
+Brantford,brantford,2013-07-01,0.42
+Brantford,brantford,2013-10-01,0.4
+Brantford,brantford,2014-01-01,0.42
+Brantford,brantford,2014-04-01,0.36
+Brantford,brantford,2014-07-01,0.34
+Brantford,brantford,2014-10-01,0.32
+Brantford,brantford,2015-01-01,0.33
+Brantford,brantford,2015-04-01,0.34
+Brantford,brantford,2015-07-01,0.34
+Brantford,brantford,2015-10-01,0.27
+Brantford,brantford,2016-01-01,0.28
+Brantford,brantford,2016-04-01,0.27
+Brantford,brantford,2016-07-01,0.24
+Brantford,brantford,2016-10-01,0.25
+Brantford,brantford,2017-01-01,0.2
+Brantford,brantford,2017-04-01,0.18
+Brantford,brantford,2017-07-01,0.13
+Brantford,brantford,2017-10-01,0.15
+Brantford,brantford,2018-01-01,0.17
+Brantford,brantford,2018-04-01,0.18
+Brantford,brantford,2018-07-01,0.13
+Brantford,brantford,2018-10-01,0.1
+Brantford,brantford,2019-01-01,0.11
+Brantford,brantford,2019-04-01,0.1
+Brantford,brantford,2019-07-01,0.14
+Brantford,brantford,2019-10-01,0.14
+Brantford,brantford,2020-01-01,0.15
+Brantford,brantford,2020-04-01,0.17
+Brantford,brantford,2020-07-01,0.16
+Brantford,brantford,2020-10-01,0.15
+Brantford,brantford,2021-01-01,0.15
+Brantford,brantford,2021-04-01,0.13
+Brantford,brantford,2021-07-01,0.11
+Brantford,brantford,2021-10-01,0.12
+Brantford,brantford,2022-01-01,0.13
+Brantford,brantford,2022-04-01,0.13
+Brantford,brantford,2022-07-01,0.11
+Brantford,brantford,2022-10-01,0.15
+Brantford,brantford,2023-01-01,0.11
+Brantford,brantford,2023-04-01,0.11
+Brantford,brantford,2023-07-01,0.13
+Brantford,brantford,2023-10-01,0.17
+Brantford,brantford,2024-01-01,0.18
+Brantford,brantford,2024-04-01,0.2
+Brantford,brantford,2024-07-01,0.2
+Brantford,brantford,2024-10-01,0.2
+Brantford,brantford,2025-01-01,0.19
+Brantford,brantford,2025-04-01,0.26
+Brantford,brantford,2025-07-01,0.25
+Brantford,brantford,2025-10-01,0.27
+Guelph,guelph,2012-07-01,0.21
+Guelph,guelph,2012-10-01,0.15
+Guelph,guelph,2013-01-01,0.23
+Guelph,guelph,2013-04-01,0.19
+Guelph,guelph,2013-07-01,0.2
+Guelph,guelph,2013-10-01,0.15
+Guelph,guelph,2014-01-01,0.18
+Guelph,guelph,2014-04-01,0.18
+Guelph,guelph,2014-07-01,0.17
+Guelph,guelph,2014-10-01,0.15
+Guelph,guelph,2015-01-01,0.09
+Guelph,guelph,2015-04-01,0.15
+Guelph,guelph,2015-07-01,0.11
+Guelph,guelph,2015-10-01,0.1
+Guelph,guelph,2016-01-01,0.14
+Guelph,guelph,2016-04-01,0.14
+Guelph,guelph,2016-07-01,0.1
+Guelph,guelph,2016-10-01,0.1
+Guelph,guelph,2017-01-01,0.1
+Guelph,guelph,2017-04-01,0.1
+Guelph,guelph,2017-07-01,0.09
+Guelph,guelph,2017-10-01,0.08
+Guelph,guelph,2018-01-01,0.08
+Guelph,guelph,2018-04-01,0.08
+Guelph,guelph,2018-07-01,0.09
+Guelph,guelph,2018-10-01,0.05
+Guelph,guelph,2019-01-01,0.05
+Guelph,guelph,2019-04-01,0.05
+Guelph,guelph,2019-07-01,0.05
+Guelph,guelph,2019-10-01,0.07
+Guelph,guelph,2020-01-01,0.05
+Guelph,guelph,2020-04-01,0.07
+Guelph,guelph,2020-07-01,0.07
+Guelph,guelph,2020-10-01,0.06
+Guelph,guelph,2021-01-01,0.05
+Guelph,guelph,2021-04-01,0.04
+Guelph,guelph,2021-07-01,0.03
+Guelph,guelph,2021-10-01,0.04
+Guelph,guelph,2022-01-01,0.05
+Guelph,guelph,2022-04-01,0.06
+Guelph,guelph,2022-07-01,0.05
+Guelph,guelph,2022-10-01,0.07
+Guelph,guelph,2023-01-01,0.08
+Guelph,guelph,2023-04-01,0.07
+Guelph,guelph,2023-07-01,0.08
+Guelph,guelph,2023-10-01,0.09
+Guelph,guelph,2024-01-01,0.09
+Guelph,guelph,2024-04-01,0.08
+Guelph,guelph,2024-07-01,0.1
+Guelph,guelph,2024-10-01,0.15
+Guelph,guelph,2025-01-01,0.15
+Guelph,guelph,2025-04-01,0.13
+Guelph,guelph,2025-07-01,0.12
+Guelph,guelph,2025-10-01,0.18
+London,london,2012-07-01,0.39
+London,london,2012-10-01,0.4
+London,london,2013-01-01,0.39
+London,london,2013-04-01,0.33
+London,london,2013-07-01,0.32
+London,london,2013-10-01,0.35
+London,london,2014-01-01,0.32
+London,london,2014-04-01,0.33
+London,london,2014-07-01,0.33
+London,london,2014-10-01,0.32
+London,london,2015-01-01,0.3
+London,london,2015-04-01,0.28
+London,london,2015-07-01,0.28
+London,london,2015-10-01,0.31
+London,london,2016-01-01,0.3
+London,london,2016-04-01,0.26
+London,london,2016-07-01,0.25
+London,london,2016-10-01,0.24
+London,london,2017-01-01,0.21
+London,london,2017-04-01,0.21
+London,london,2017-07-01,0.19
+London,london,2017-10-01,0.15
+London,london,2018-01-01,0.17
+London,london,2018-04-01,0.14
+London,london,2018-07-01,0.14
+London,london,2018-10-01,0.14
+London,london,2019-01-01,0.13
+London,london,2019-04-01,0.11
+London,london,2019-07-01,0.1
+London,london,2019-10-01,0.1
+London,london,2020-01-01,0.12
+London,london,2020-04-01,0.13
+London,london,2020-07-01,0.13
+London,london,2020-10-01,0.13
+London,london,2021-01-01,0.12
+London,london,2021-04-01,0.1
+London,london,2021-07-01,0.09
+London,london,2021-10-01,0.07
+London,london,2022-01-01,0.07
+London,london,2022-04-01,0.05
+London,london,2022-07-01,0.06
+London,london,2022-10-01,0.07
+London,london,2023-01-01,0.09
+London,london,2023-04-01,0.1
+London,london,2023-07-01,0.11
+London,london,2023-10-01,0.11
+London,london,2024-01-01,0.14
+London,london,2024-04-01,0.16
+London,london,2024-07-01,0.19
+London,london,2024-10-01,0.19
+London,london,2025-01-01,0.21
+London,london,2025-04-01,0.18
+London,london,2025-07-01,0.19
+London,london,2025-10-01,0.23
+Windsor,windsor,2012-07-01,0.54
+Windsor,windsor,2012-10-01,0.53
+Windsor,windsor,2013-01-01,0.51
+Windsor,windsor,2013-04-01,0.47
+Windsor,windsor,2013-07-01,0.44
+Windsor,windsor,2013-10-01,0.4
+Windsor,windsor,2014-01-01,0.4
+Windsor,windsor,2014-04-01,0.34
+Windsor,windsor,2014-07-01,0.38
+Windsor,windsor,2014-10-01,0.38
+Windsor,windsor,2015-01-01,0.36
+Windsor,windsor,2015-04-01,0.35
+Windsor,windsor,2015-07-01,0.35
+Windsor,windsor,2015-10-01,0.4
+Windsor,windsor,2016-01-01,0.33
+Windsor,windsor,2016-04-01,0.26
+Windsor,windsor,2016-07-01,0.24
+Windsor,windsor,2016-10-01,0.24
+Windsor,windsor,2017-01-01,0.22
+Windsor,windsor,2017-04-01,0.2
+Windsor,windsor,2017-07-01,0.21
+Windsor,windsor,2017-10-01,0.19
+Windsor,windsor,2018-01-01,0.18
+Windsor,windsor,2018-04-01,0.18
+Windsor,windsor,2018-07-01,0.16
+Windsor,windsor,2018-10-01,0.16
+Windsor,windsor,2019-01-01,0.15
+Windsor,windsor,2019-04-01,0.15
+Windsor,windsor,2019-07-01,0.16
+Windsor,windsor,2019-10-01,0.15
+Windsor,windsor,2020-01-01,0.13
+Windsor,windsor,2020-04-01,0.12
+Windsor,windsor,2020-07-01,0.16
+Windsor,windsor,2020-10-01,0.11
+Windsor,windsor,2021-01-01,0.14
+Windsor,windsor,2021-04-01,0.09
+Windsor,windsor,2021-07-01,0.09
+Windsor,windsor,2021-10-01,0.09
+Windsor,windsor,2022-01-01,0.08
+Windsor,windsor,2022-04-01,0.07
+Windsor,windsor,2022-07-01,0.06
+Windsor,windsor,2022-10-01,0.09
+Windsor,windsor,2023-01-01,0.1
+Windsor,windsor,2023-04-01,0.09
+Windsor,windsor,2023-07-01,0.1
+Windsor,windsor,2023-10-01,0.12
+Windsor,windsor,2024-01-01,0.14
+Windsor,windsor,2024-04-01,0.15
+Windsor,windsor,2024-07-01,0.18
+Windsor,windsor,2024-10-01,0.15
+Windsor,windsor,2025-01-01,0.16
+Windsor,windsor,2025-04-01,0.18
+Windsor,windsor,2025-07-01,0.19
+Windsor,windsor,2025-10-01,0.22
+Barrie,barrie,2012-07-01,0.42
+Barrie,barrie,2012-10-01,0.39
+Barrie,barrie,2013-01-01,0.39
+Barrie,barrie,2013-04-01,0.35
+Barrie,barrie,2013-07-01,0.34
+Barrie,barrie,2013-10-01,0.37
+Barrie,barrie,2014-01-01,0.37
+Barrie,barrie,2014-04-01,0.31
+Barrie,barrie,2014-07-01,0.31
+Barrie,barrie,2014-10-01,0.3
+Barrie,barrie,2015-01-01,0.33
+Barrie,barrie,2015-04-01,0.26
+Barrie,barrie,2015-07-01,0.25
+Barrie,barrie,2015-10-01,0.22
+Barrie,barrie,2016-01-01,0.22
+Barrie,barrie,2016-04-01,0.21
+Barrie,barrie,2016-07-01,0.19
+Barrie,barrie,2016-10-01,0.14
+Barrie,barrie,2017-01-01,0.15
+Barrie,barrie,2017-04-01,0.12
+Barrie,barrie,2017-07-01,0.13
+Barrie,barrie,2017-10-01,0.13
+Barrie,barrie,2018-01-01,0.11
+Barrie,barrie,2018-04-01,0.1
+Barrie,barrie,2018-07-01,0.11
+Barrie,barrie,2018-10-01,0.14
+Barrie,barrie,2019-01-01,0.12
+Barrie,barrie,2019-04-01,0.1
+Barrie,barrie,2019-07-01,0.11
+Barrie,barrie,2019-10-01,0.14
+Barrie,barrie,2020-01-01,0.14
+Barrie,barrie,2020-04-01,0.13
+Barrie,barrie,2020-07-01,0.16
+Barrie,barrie,2020-10-01,0.13
+Barrie,barrie,2021-01-01,0.12
+Barrie,barrie,2021-04-01,0.09
+Barrie,barrie,2021-07-01,0.08
+Barrie,barrie,2021-10-01,0.08
+Barrie,barrie,2022-01-01,0.07
+Barrie,barrie,2022-04-01,0.05
+Barrie,barrie,2022-07-01,0.05
+Barrie,barrie,2022-10-01,0.07
+Barrie,barrie,2023-01-01,0.09
+Barrie,barrie,2023-04-01,0.08
+Barrie,barrie,2023-07-01,0.1
+Barrie,barrie,2023-10-01,0.12
+Barrie,barrie,2024-01-01,0.15
+Barrie,barrie,2024-04-01,0.19
+Barrie,barrie,2024-07-01,0.22
+Barrie,barrie,2024-10-01,0.23
+Barrie,barrie,2025-01-01,0.24
+Barrie,barrie,2025-04-01,0.24
+Barrie,barrie,2025-07-01,0.27
+Barrie,barrie,2025-10-01,0.34
+Greater Sudbury,greatersudbury,2012-07-01,0.34
+Greater Sudbury,greatersudbury,2012-10-01,0.35
+Greater Sudbury,greatersudbury,2013-01-01,0.38
+Greater Sudbury,greatersudbury,2013-04-01,0.32
+Greater Sudbury,greatersudbury,2013-07-01,0.32
+Greater Sudbury,greatersudbury,2013-10-01,0.3
+Greater Sudbury,greatersudbury,2014-01-01,0.3
+Greater Sudbury,greatersudbury,2014-04-01,0.3
+Greater Sudbury,greatersudbury,2014-07-01,0.37
+Greater Sudbury,greatersudbury,2014-10-01,0.45
+Greater Sudbury,greatersudbury,2015-01-01,0.5
+Greater Sudbury,greatersudbury,2015-04-01,0.49
+Greater Sudbury,greatersudbury,2015-07-01,0.46
+Greater Sudbury,greatersudbury,2015-10-01,0.5
+Greater Sudbury,greatersudbury,2016-01-01,0.54
+Greater Sudbury,greatersudbury,2016-04-01,0.54
+Greater Sudbury,greatersudbury,2016-07-01,0.48
+Greater Sudbury,greatersudbury,2016-10-01,0.47
+Greater Sudbury,greatersudbury,2017-01-01,0.44
+Greater Sudbury,greatersudbury,2017-04-01,0.47
+Greater Sudbury,greatersudbury,2017-07-01,0.43
+Greater Sudbury,greatersudbury,2017-10-01,0.39
+Greater Sudbury,greatersudbury,2018-01-01,0.34
+Greater Sudbury,greatersudbury,2018-04-01,0.28
+Greater Sudbury,greatersudbury,2018-07-01,0.35
+Greater Sudbury,greatersudbury,2018-10-01,0.35
+Greater Sudbury,greatersudbury,2019-01-01,0.35
+Greater Sudbury,greatersudbury,2019-04-01,0.33
+Greater Sudbury,greatersudbury,2019-07-01,0.34
+Greater Sudbury,greatersudbury,2019-10-01,0.35
+Greater Sudbury,greatersudbury,2020-01-01,0.34
+Greater Sudbury,greatersudbury,2020-04-01,0.29
+Greater Sudbury,greatersudbury,2020-07-01,0.26
+Greater Sudbury,greatersudbury,2020-10-01,0.27
+Greater Sudbury,greatersudbury,2021-01-01,0.28
+Greater Sudbury,greatersudbury,2021-04-01,0.19
+Greater Sudbury,greatersudbury,2021-07-01,0.17
+Greater Sudbury,greatersudbury,2021-10-01,0.15
+Greater Sudbury,greatersudbury,2022-01-01,0.14
+Greater Sudbury,greatersudbury,2022-04-01,0.14
+Greater Sudbury,greatersudbury,2022-07-01,0.18
+Greater Sudbury,greatersudbury,2022-10-01,0.19
+Greater Sudbury,greatersudbury,2023-01-01,0.21
+Greater Sudbury,greatersudbury,2023-04-01,0.19
+Greater Sudbury,greatersudbury,2023-07-01,0.16
+Greater Sudbury,greatersudbury,2023-10-01,0.14
+Greater Sudbury,greatersudbury,2024-01-01,0.17
+Greater Sudbury,greatersudbury,2024-04-01,0.17
+Greater Sudbury,greatersudbury,2024-07-01,0.18
+Greater Sudbury,greatersudbury,2024-10-01,0.17
+Greater Sudbury,greatersudbury,2025-01-01,0.21
+Greater Sudbury,greatersudbury,2025-04-01,0.21
+Greater Sudbury,greatersudbury,2025-07-01,0.17
+Greater Sudbury,greatersudbury,2025-10-01,0.18
+Thunder Bay,thunderbay,2012-07-01,0.33
+Thunder Bay,thunderbay,2012-10-01,0.32
+Thunder Bay,thunderbay,2013-01-01,0.33
+Thunder Bay,thunderbay,2013-04-01,0.28
+Thunder Bay,thunderbay,2013-07-01,0.32
+Thunder Bay,thunderbay,2013-10-01,0.29
+Thunder Bay,thunderbay,2014-01-01,0.31
+Thunder Bay,thunderbay,2014-04-01,0.25
+Thunder Bay,thunderbay,2014-07-01,0.19
+Thunder Bay,thunderbay,2014-10-01,0.21
+Thunder Bay,thunderbay,2015-01-01,0.28
+Thunder Bay,thunderbay,2015-04-01,0.26
+Thunder Bay,thunderbay,2015-07-01,0.28
+Thunder Bay,thunderbay,2015-10-01,0.23
+Thunder Bay,thunderbay,2016-01-01,0.25
+Thunder Bay,thunderbay,2016-04-01,0.25
+Thunder Bay,thunderbay,2016-07-01,0.27
+Thunder Bay,thunderbay,2016-10-01,0.21
+Thunder Bay,thunderbay,2017-01-01,0.27
+Thunder Bay,thunderbay,2017-04-01,0.24
+Thunder Bay,thunderbay,2017-07-01,0.24
+Thunder Bay,thunderbay,2017-10-01,0.23
+Thunder Bay,thunderbay,2018-01-01,0.25
+Thunder Bay,thunderbay,2018-04-01,0.24
+Thunder Bay,thunderbay,2018-07-01,0.31
+Thunder Bay,thunderbay,2018-10-01,0.35
+Thunder Bay,thunderbay,2019-01-01,0.36
+Thunder Bay,thunderbay,2019-04-01,0.32
+Thunder Bay,thunderbay,2019-07-01,0.38
+Thunder Bay,thunderbay,2019-10-01,0.3
+Thunder Bay,thunderbay,2020-01-01,0.29
+Thunder Bay,thunderbay,2020-04-01,0.31
+Thunder Bay,thunderbay,2020-07-01,0.32
+Thunder Bay,thunderbay,2020-10-01,0.26
+Thunder Bay,thunderbay,2021-01-01,0.28
+Thunder Bay,thunderbay,2021-04-01,0.21
+Thunder Bay,thunderbay,2021-07-01,0.21
+Thunder Bay,thunderbay,2021-10-01,0.19
+Thunder Bay,thunderbay,2022-01-01,0.21
+Thunder Bay,thunderbay,2022-04-01,0.18
+Thunder Bay,thunderbay,2022-07-01,0.2
+Thunder Bay,thunderbay,2022-10-01,0.26
+Thunder Bay,thunderbay,2023-01-01,0.21
+Thunder Bay,thunderbay,2023-04-01,0.19
+Thunder Bay,thunderbay,2023-07-01,0.16
+Thunder Bay,thunderbay,2023-10-01,0.15
+Thunder Bay,thunderbay,2024-01-01,0.24
+Thunder Bay,thunderbay,2024-04-01,0.2
+Thunder Bay,thunderbay,2024-07-01,0.22
+Thunder Bay,thunderbay,2024-10-01,0.31
+Thunder Bay,thunderbay,2025-01-01,0.26
+Thunder Bay,thunderbay,2025-04-01,0.3
+Thunder Bay,thunderbay,2025-07-01,0.24
+Thunder Bay,thunderbay,2025-10-01,0.25
+Winnipeg,winnipeg,2012-07-01,0.2
+Winnipeg,winnipeg,2012-10-01,0.22
+Winnipeg,winnipeg,2013-01-01,0.23
+Winnipeg,winnipeg,2013-04-01,0.21
+Winnipeg,winnipeg,2013-07-01,0.23
+Winnipeg,winnipeg,2013-10-01,0.22
+Winnipeg,winnipeg,2014-01-01,0.23
+Winnipeg,winnipeg,2014-04-01,0.2
+Winnipeg,winnipeg,2014-07-01,0.2
+Winnipeg,winnipeg,2014-10-01,0.21
+Winnipeg,winnipeg,2015-01-01,0.24
+Winnipeg,winnipeg,2015-04-01,0.23
+Winnipeg,winnipeg,2015-07-01,0.22
+Winnipeg,winnipeg,2015-10-01,0.26
+Winnipeg,winnipeg,2016-01-01,0.27
+Winnipeg,winnipeg,2016-04-01,0.29
+Winnipeg,winnipeg,2016-07-01,0.29
+Winnipeg,winnipeg,2016-10-01,0.29
+Winnipeg,winnipeg,2017-01-01,0.29
+Winnipeg,winnipeg,2017-04-01,0.27
+Winnipeg,winnipeg,2017-07-01,0.26
+Winnipeg,winnipeg,2017-10-01,0.24
+Winnipeg,winnipeg,2018-01-01,0.24
+Winnipeg,winnipeg,2018-04-01,0.26
+Winnipeg,winnipeg,2018-07-01,0.25
+Winnipeg,winnipeg,2018-10-01,0.28
+Winnipeg,winnipeg,2019-01-01,0.28
+Winnipeg,winnipeg,2019-04-01,0.27
+Winnipeg,winnipeg,2019-07-01,0.29
+Winnipeg,winnipeg,2019-10-01,0.31
+Winnipeg,winnipeg,2020-01-01,0.32
+Winnipeg,winnipeg,2020-04-01,0.32
+Winnipeg,winnipeg,2020-07-01,0.29
+Winnipeg,winnipeg,2020-10-01,0.24
+Winnipeg,winnipeg,2021-01-01,0.24
+Winnipeg,winnipeg,2021-04-01,0.21
+Winnipeg,winnipeg,2021-07-01,0.2
+Winnipeg,winnipeg,2021-10-01,0.19
+Winnipeg,winnipeg,2022-01-01,0.19
+Winnipeg,winnipeg,2022-04-01,0.17
+Winnipeg,winnipeg,2022-07-01,0.17
+Winnipeg,winnipeg,2022-10-01,0.17
+Winnipeg,winnipeg,2023-01-01,0.18
+Winnipeg,winnipeg,2023-04-01,0.18
+Winnipeg,winnipeg,2023-07-01,0.18
+Winnipeg,winnipeg,2023-10-01,0.2
+Winnipeg,winnipeg,2024-01-01,0.21
+Winnipeg,winnipeg,2024-04-01,0.2
+Winnipeg,winnipeg,2024-07-01,0.22
+Winnipeg,winnipeg,2024-10-01,0.23
+Winnipeg,winnipeg,2025-01-01,0.25
+Winnipeg,winnipeg,2025-04-01,0.23
+Winnipeg,winnipeg,2025-07-01,0.23
+Winnipeg,winnipeg,2025-10-01,0.25
+Regina,regina,2012-07-01,0.28
+Regina,regina,2012-10-01,0.3
+Regina,regina,2013-01-01,0.31
+Regina,regina,2013-04-01,0.31
+Regina,regina,2013-07-01,0.25
+Regina,regina,2013-10-01,0.27
+Regina,regina,2014-01-01,0.31
+Regina,regina,2014-04-01,0.26
+Regina,regina,2014-07-01,0.31
+Regina,regina,2014-10-01,0.32
+Regina,regina,2015-01-01,0.38
+Regina,regina,2015-04-01,0.38
+Regina,regina,2015-07-01,0.35
+Regina,regina,2015-10-01,0.4
+Regina,regina,2016-01-01,0.45
+Regina,regina,2016-04-01,0.48
+Regina,regina,2016-07-01,0.46
+Regina,regina,2016-10-01,0.47
+Regina,regina,2017-01-01,0.49
+Regina,regina,2017-04-01,0.51
+Regina,regina,2017-07-01,0.5
+Regina,regina,2017-10-01,0.48
+Regina,regina,2018-01-01,0.53
+Regina,regina,2018-04-01,0.58
+Regina,regina,2018-07-01,0.65
+Regina,regina,2018-10-01,0.59
+Regina,regina,2019-01-01,0.64
+Regina,regina,2019-04-01,0.68
+Regina,regina,2019-07-01,0.63
+Regina,regina,2019-10-01,0.62
+Regina,regina,2020-01-01,0.69
+Regina,regina,2020-04-01,0.73
+Regina,regina,2020-07-01,0.71
+Regina,regina,2020-10-01,0.57
+Regina,regina,2021-01-01,0.57
+Regina,regina,2021-04-01,0.51
+Regina,regina,2021-07-01,0.48
+Regina,regina,2021-10-01,0.48
+Regina,regina,2022-01-01,0.53
+Regina,regina,2022-04-01,0.55
+Regina,regina,2022-07-01,0.57
+Regina,regina,2022-10-01,0.55
+Regina,regina,2023-01-01,0.54
+Regina,regina,2023-04-01,0.5
+Regina,regina,2023-07-01,0.48
+Regina,regina,2023-10-01,0.52
+Regina,regina,2024-01-01,0.51
+Regina,regina,2024-04-01,0.47
+Regina,regina,2024-07-01,0.44
+Regina,regina,2024-10-01,0.45
+Regina,regina,2025-01-01,0.45
+Regina,regina,2025-04-01,0.45
+Regina,regina,2025-07-01,0.45
+Regina,regina,2025-10-01,0.43
+Saskatoon,saskatoon,2012-07-01,0.26
+Saskatoon,saskatoon,2012-10-01,0.28
+Saskatoon,saskatoon,2013-01-01,0.28
+Saskatoon,saskatoon,2013-04-01,0.27
+Saskatoon,saskatoon,2013-07-01,0.26
+Saskatoon,saskatoon,2013-10-01,0.27
+Saskatoon,saskatoon,2014-01-01,0.28
+Saskatoon,saskatoon,2014-04-01,0.25
+Saskatoon,saskatoon,2014-07-01,0.21
+Saskatoon,saskatoon,2014-10-01,0.27
+Saskatoon,saskatoon,2015-01-01,0.29
+Saskatoon,saskatoon,2015-04-01,0.34
+Saskatoon,saskatoon,2015-07-01,0.36
+Saskatoon,saskatoon,2015-10-01,0.38
+Saskatoon,saskatoon,2016-01-01,0.39
+Saskatoon,saskatoon,2016-04-01,0.43
+Saskatoon,saskatoon,2016-07-01,0.48
+Saskatoon,saskatoon,2016-10-01,0.51
+Saskatoon,saskatoon,2017-01-01,0.52
+Saskatoon,saskatoon,2017-04-01,0.55
+Saskatoon,saskatoon,2017-07-01,0.53
+Saskatoon,saskatoon,2017-10-01,0.55
+Saskatoon,saskatoon,2018-01-01,0.52
+Saskatoon,saskatoon,2018-04-01,0.55
+Saskatoon,saskatoon,2018-07-01,0.56
+Saskatoon,saskatoon,2018-10-01,0.57
+Saskatoon,saskatoon,2019-01-01,0.57
+Saskatoon,saskatoon,2019-04-01,0.59
+Saskatoon,saskatoon,2019-07-01,0.61
+Saskatoon,saskatoon,2019-10-01,0.62
+Saskatoon,saskatoon,2020-01-01,0.6
+Saskatoon,saskatoon,2020-04-01,0.56
+Saskatoon,saskatoon,2020-07-01,0.52
+Saskatoon,saskatoon,2020-10-01,0.43
+Saskatoon,saskatoon,2021-01-01,0.44
+Saskatoon,saskatoon,2021-04-01,0.42
+Saskatoon,saskatoon,2021-07-01,0.37
+Saskatoon,saskatoon,2021-10-01,0.35
+Saskatoon,saskatoon,2022-01-01,0.32
+Saskatoon,saskatoon,2022-04-01,0.31
+Saskatoon,saskatoon,2022-07-01,0.34
+Saskatoon,saskatoon,2022-10-01,0.35
+Saskatoon,saskatoon,2023-01-01,0.34
+Saskatoon,saskatoon,2023-04-01,0.28
+Saskatoon,saskatoon,2023-07-01,0.29
+Saskatoon,saskatoon,2023-10-01,0.29
+Saskatoon,saskatoon,2024-01-01,0.33
+Saskatoon,saskatoon,2024-04-01,0.3
+Saskatoon,saskatoon,2024-07-01,0.3
+Saskatoon,saskatoon,2024-10-01,0.32
+Saskatoon,saskatoon,2025-01-01,0.32
+Saskatoon,saskatoon,2025-04-01,0.31
+Saskatoon,saskatoon,2025-07-01,0.25
+Saskatoon,saskatoon,2025-10-01,0.25
+Calgary,calgary,2012-07-01,0.59
+Calgary,calgary,2012-10-01,0.52
+Calgary,calgary,2013-01-01,0.48
+Calgary,calgary,2013-04-01,0.43
+Calgary,calgary,2013-07-01,0.39
+Calgary,calgary,2013-10-01,0.38
+Calgary,calgary,2014-01-01,0.34
+Calgary,calgary,2014-04-01,0.3
+Calgary,calgary,2014-07-01,0.27
+Calgary,calgary,2014-10-01,0.26
+Calgary,calgary,2015-01-01,0.26
+Calgary,calgary,2015-04-01,0.25
+Calgary,calgary,2015-07-01,0.26
+Calgary,calgary,2015-10-01,0.27
+Calgary,calgary,2016-01-01,0.3
+Calgary,calgary,2016-04-01,0.32
+Calgary,calgary,2016-07-01,0.34
+Calgary,calgary,2016-10-01,0.35
+Calgary,calgary,2017-01-01,0.37
+Calgary,calgary,2017-04-01,0.34
+Calgary,calgary,2017-07-01,0.34
+Calgary,calgary,2017-10-01,0.33
+Calgary,calgary,2018-01-01,0.34
+Calgary,calgary,2018-04-01,0.32
+Calgary,calgary,2018-07-01,0.32
+Calgary,calgary,2018-10-01,0.35
+Calgary,calgary,2019-01-01,0.34
+Calgary,calgary,2019-04-01,0.36
+Calgary,calgary,2019-07-01,0.37
+Calgary,calgary,2019-10-01,0.37
+Calgary,calgary,2020-01-01,0.39
+Calgary,calgary,2020-04-01,0.39
+Calgary,calgary,2020-07-01,0.37
+Calgary,calgary,2020-10-01,0.32
+Calgary,calgary,2021-01-01,0.31
+Calgary,calgary,2021-04-01,0.29
+Calgary,calgary,2021-07-01,0.3
+Calgary,calgary,2021-10-01,0.29
+Calgary,calgary,2022-01-01,0.26
+Calgary,calgary,2022-04-01,0.22
+Calgary,calgary,2022-07-01,0.19
+Calgary,calgary,2022-10-01,0.18
+Calgary,calgary,2023-01-01,0.19
+Calgary,calgary,2023-04-01,0.18
+Calgary,calgary,2023-07-01,0.17
+Calgary,calgary,2023-10-01,0.18
+Calgary,calgary,2024-01-01,0.18
+Calgary,calgary,2024-04-01,0.17
+Calgary,calgary,2024-07-01,0.17
+Calgary,calgary,2024-10-01,0.17
+Calgary,calgary,2025-01-01,0.18
+Calgary,calgary,2025-04-01,0.16
+Calgary,calgary,2025-07-01,0.16
+Calgary,calgary,2025-10-01,0.17
+Edmonton,edmonton,2012-07-01,0.6
+Edmonton,edmonton,2012-10-01,0.56
+Edmonton,edmonton,2013-01-01,0.53
+Edmonton,edmonton,2013-04-01,0.47
+Edmonton,edmonton,2013-07-01,0.46
+Edmonton,edmonton,2013-10-01,0.41
+Edmonton,edmonton,2014-01-01,0.44
+Edmonton,edmonton,2014-04-01,0.37
+Edmonton,edmonton,2014-07-01,0.34
+Edmonton,edmonton,2014-10-01,0.32
+Edmonton,edmonton,2015-01-01,0.33
+Edmonton,edmonton,2015-04-01,0.33
+Edmonton,edmonton,2015-07-01,0.34
+Edmonton,edmonton,2015-10-01,0.35
+Edmonton,edmonton,2016-01-01,0.4
+Edmonton,edmonton,2016-04-01,0.43
+Edmonton,edmonton,2016-07-01,0.5
+Edmonton,edmonton,2016-10-01,0.52
+Edmonton,edmonton,2017-01-01,0.54
+Edmonton,edmonton,2017-04-01,0.54
+Edmonton,edmonton,2017-07-01,0.54
+Edmonton,edmonton,2017-10-01,0.54
+Edmonton,edmonton,2018-01-01,0.53
+Edmonton,edmonton,2018-04-01,0.51
+Edmonton,edmonton,2018-07-01,0.51
+Edmonton,edmonton,2018-10-01,0.54
+Edmonton,edmonton,2019-01-01,0.55
+Edmonton,edmonton,2019-04-01,0.57
+Edmonton,edmonton,2019-07-01,0.54
+Edmonton,edmonton,2019-10-01,0.54
+Edmonton,edmonton,2020-01-01,0.55
+Edmonton,edmonton,2020-04-01,0.55
+Edmonton,edmonton,2020-07-01,0.53
+Edmonton,edmonton,2020-10-01,0.46
+Edmonton,edmonton,2021-01-01,0.47
+Edmonton,edmonton,2021-04-01,0.46
+Edmonton,edmonton,2021-07-01,0.43
+Edmonton,edmonton,2021-10-01,0.45
+Edmonton,edmonton,2022-01-01,0.42
+Edmonton,edmonton,2022-04-01,0.38
+Edmonton,edmonton,2022-07-01,0.35
+Edmonton,edmonton,2022-10-01,0.34
+Edmonton,edmonton,2023-01-01,0.35
+Edmonton,edmonton,2023-04-01,0.33
+Edmonton,edmonton,2023-07-01,0.32
+Edmonton,edmonton,2023-10-01,0.32
+Edmonton,edmonton,2024-01-01,0.34
+Edmonton,edmonton,2024-04-01,0.34
+Edmonton,edmonton,2024-07-01,0.33
+Edmonton,edmonton,2024-10-01,0.33
+Edmonton,edmonton,2025-01-01,0.34
+Edmonton,edmonton,2025-04-01,0.31
+Edmonton,edmonton,2025-07-01,0.29
+Edmonton,edmonton,2025-10-01,0.28
+Kelowna,kelowna,2012-07-01,0.68
+Kelowna,kelowna,2012-10-01,0.63
+Kelowna,kelowna,2013-01-01,0.55
+Kelowna,kelowna,2013-04-01,0.64
+Kelowna,kelowna,2013-07-01,0.58
+Kelowna,kelowna,2013-10-01,0.59
+Kelowna,kelowna,2014-01-01,0.61
+Kelowna,kelowna,2014-04-01,0.55
+Kelowna,kelowna,2014-07-01,0.56
+Kelowna,kelowna,2014-10-01,0.47
+Kelowna,kelowna,2015-01-01,0.54
+Kelowna,kelowna,2015-04-01,0.51
+Kelowna,kelowna,2015-07-01,0.43
+Kelowna,kelowna,2015-10-01,0.38
+Kelowna,kelowna,2016-01-01,0.38
+Kelowna,kelowna,2016-04-01,0.34
+Kelowna,kelowna,2016-07-01,0.35
+Kelowna,kelowna,2016-10-01,0.37
+Kelowna,kelowna,2017-01-01,0.33
+Kelowna,kelowna,2017-04-01,0.28
+Kelowna,kelowna,2017-07-01,0.26
+Kelowna,kelowna,2017-10-01,0.21
+Kelowna,kelowna,2018-01-01,0.19
+Kelowna,kelowna,2018-04-01,0.21
+Kelowna,kelowna,2018-07-01,0.2
+Kelowna,kelowna,2018-10-01,0.21
+Kelowna,kelowna,2019-01-01,0.22
+Kelowna,kelowna,2019-04-01,0.2
+Kelowna,kelowna,2019-07-01,0.19
+Kelowna,kelowna,2019-10-01,0.18
+Kelowna,kelowna,2020-01-01,0.19
+Kelowna,kelowna,2020-04-01,0.21
+Kelowna,kelowna,2020-07-01,0.21
+Kelowna,kelowna,2020-10-01,0.19
+Kelowna,kelowna,2021-01-01,0.21
+Kelowna,kelowna,2021-04-01,0.16
+Kelowna,kelowna,2021-07-01,0.15
+Kelowna,kelowna,2021-10-01,0.15
+Kelowna,kelowna,2022-01-01,0.14
+Kelowna,kelowna,2022-04-01,0.1
+Kelowna,kelowna,2022-07-01,0.1
+Kelowna,kelowna,2022-10-01,0.1
+Kelowna,kelowna,2023-01-01,0.13
+Kelowna,kelowna,2023-04-01,0.12
+Kelowna,kelowna,2023-07-01,0.13
+Kelowna,kelowna,2023-10-01,0.13
+Kelowna,kelowna,2024-01-01,0.14
+Kelowna,kelowna,2024-04-01,0.18
+Kelowna,kelowna,2024-07-01,0.2
+Kelowna,kelowna,2024-10-01,0.17
+Kelowna,kelowna,2025-01-01,0.18
+Kelowna,kelowna,2025-04-01,0.19
+Kelowna,kelowna,2025-07-01,0.18
+Kelowna,kelowna,2025-10-01,0.21
+Abbotsford-Mission,abbotsfordmission,2012-07-01,0.68
+Abbotsford-Mission,abbotsfordmission,2012-10-01,0.63
+Abbotsford-Mission,abbotsfordmission,2013-01-01,0.66
+Abbotsford-Mission,abbotsfordmission,2013-04-01,0.63
+Abbotsford-Mission,abbotsfordmission,2013-07-01,0.6
+Abbotsford-Mission,abbotsfordmission,2013-10-01,0.6
+Abbotsford-Mission,abbotsfordmission,2014-01-01,0.65
+Abbotsford-Mission,abbotsfordmission,2014-04-01,0.66
+Abbotsford-Mission,abbotsfordmission,2014-07-01,0.61
+Abbotsford-Mission,abbotsfordmission,2014-10-01,0.64
+Abbotsford-Mission,abbotsfordmission,2015-01-01,0.57
+Abbotsford-Mission,abbotsfordmission,2015-04-01,0.55
+Abbotsford-Mission,abbotsfordmission,2015-07-01,0.44
+Abbotsford-Mission,abbotsfordmission,2015-10-01,0.38
+Abbotsford-Mission,abbotsfordmission,2016-01-01,0.35
+Abbotsford-Mission,abbotsfordmission,2016-04-01,0.3
+Abbotsford-Mission,abbotsfordmission,2016-07-01,0.27
+Abbotsford-Mission,abbotsfordmission,2016-10-01,0.23
+Abbotsford-Mission,abbotsfordmission,2017-01-01,0.23
+Abbotsford-Mission,abbotsfordmission,2017-04-01,0.18
+Abbotsford-Mission,abbotsfordmission,2017-07-01,0.17
+Abbotsford-Mission,abbotsfordmission,2017-10-01,0.16
+Abbotsford-Mission,abbotsfordmission,2018-01-01,0.14
+Abbotsford-Mission,abbotsfordmission,2018-04-01,0.15
+Abbotsford-Mission,abbotsfordmission,2018-07-01,0.14
+Abbotsford-Mission,abbotsfordmission,2018-10-01,0.11
+Abbotsford-Mission,abbotsfordmission,2019-01-01,0.1
+Abbotsford-Mission,abbotsfordmission,2019-04-01,0.1
+Abbotsford-Mission,abbotsfordmission,2019-07-01,0.11
+Abbotsford-Mission,abbotsfordmission,2019-10-01,0.1
+Abbotsford-Mission,abbotsfordmission,2020-01-01,0.08
+Abbotsford-Mission,abbotsfordmission,2020-04-01,0.11
+Abbotsford-Mission,abbotsfordmission,2020-07-01,0.11
+Abbotsford-Mission,abbotsfordmission,2020-10-01,0.11
+Abbotsford-Mission,abbotsfordmission,2021-01-01,0.12
+Abbotsford-Mission,abbotsfordmission,2021-04-01,0.12
+Abbotsford-Mission,abbotsfordmission,2021-07-01,0.08
+Abbotsford-Mission,abbotsfordmission,2021-10-01,0.09
+Abbotsford-Mission,abbotsfordmission,2022-01-01,0.07
+Abbotsford-Mission,abbotsfordmission,2022-04-01,0.06
+Abbotsford-Mission,abbotsfordmission,2022-07-01,0.07
+Abbotsford-Mission,abbotsfordmission,2022-10-01,0.07
+Abbotsford-Mission,abbotsfordmission,2023-01-01,0.07
+Abbotsford-Mission,abbotsfordmission,2023-04-01,0.08
+Abbotsford-Mission,abbotsfordmission,2023-07-01,0.11
+Abbotsford-Mission,abbotsfordmission,2023-10-01,0.13
+Abbotsford-Mission,abbotsfordmission,2024-01-01,0.19
+Abbotsford-Mission,abbotsfordmission,2024-04-01,0.2
+Abbotsford-Mission,abbotsfordmission,2024-07-01,0.2
+Abbotsford-Mission,abbotsfordmission,2024-10-01,0.22
+Abbotsford-Mission,abbotsfordmission,2025-01-01,0.23
+Abbotsford-Mission,abbotsfordmission,2025-04-01,0.24
+Abbotsford-Mission,abbotsfordmission,2025-07-01,0.26
+Abbotsford-Mission,abbotsfordmission,2025-10-01,0.29
+Vancouver,vancouver,2012-07-01,0.29
+Vancouver,vancouver,2012-10-01,0.29
+Vancouver,vancouver,2013-01-01,0.31
+Vancouver,vancouver,2013-04-01,0.31
+Vancouver,vancouver,2013-07-01,0.31
+Vancouver,vancouver,2013-10-01,0.31
+Vancouver,vancouver,2014-01-01,0.31
+Vancouver,vancouver,2014-04-01,0.3
+Vancouver,vancouver,2014-07-01,0.3
+Vancouver,vancouver,2014-10-01,0.29
+Vancouver,vancouver,2015-01-01,0.29
+Vancouver,vancouver,2015-04-01,0.28
+Vancouver,vancouver,2015-07-01,0.25
+Vancouver,vancouver,2015-10-01,0.23
+Vancouver,vancouver,2016-01-01,0.23
+Vancouver,vancouver,2016-04-01,0.2
+Vancouver,vancouver,2016-07-01,0.17
+Vancouver,vancouver,2016-10-01,0.15
+Vancouver,vancouver,2017-01-01,0.14
+Vancouver,vancouver,2017-04-01,0.13
+Vancouver,vancouver,2017-07-01,0.11
+Vancouver,vancouver,2017-10-01,0.11
+Vancouver,vancouver,2018-01-01,0.11
+Vancouver,vancouver,2018-04-01,0.1
+Vancouver,vancouver,2018-07-01,0.11
+Vancouver,vancouver,2018-10-01,0.11
+Vancouver,vancouver,2019-01-01,0.12
+Vancouver,vancouver,2019-04-01,0.12
+Vancouver,vancouver,2019-07-01,0.12
+Vancouver,vancouver,2019-10-01,0.12
+Vancouver,vancouver,2020-01-01,0.13
+Vancouver,vancouver,2020-04-01,0.15
+Vancouver,vancouver,2020-07-01,0.15
+Vancouver,vancouver,2020-10-01,0.13
+Vancouver,vancouver,2021-01-01,0.14
+Vancouver,vancouver,2021-04-01,0.12
+Vancouver,vancouver,2021-07-01,0.11
+Vancouver,vancouver,2021-10-01,0.1
+Vancouver,vancouver,2022-01-01,0.1
+Vancouver,vancouver,2022-04-01,0.09
+Vancouver,vancouver,2022-07-01,0.08
+Vancouver,vancouver,2022-10-01,0.08
+Vancouver,vancouver,2023-01-01,0.08
+Vancouver,vancouver,2023-04-01,0.09
+Vancouver,vancouver,2023-07-01,0.1
+Vancouver,vancouver,2023-10-01,0.12
+Vancouver,vancouver,2024-01-01,0.13
+Vancouver,vancouver,2024-04-01,0.15
+Vancouver,vancouver,2024-07-01,0.14
+Vancouver,vancouver,2024-10-01,0.16
+Vancouver,vancouver,2025-01-01,0.17
+Vancouver,vancouver,2025-04-01,0.18
+Vancouver,vancouver,2025-07-01,0.18
+Vancouver,vancouver,2025-10-01,0.21
+Victoria,victoria,2012-07-01,0.31
+Victoria,victoria,2012-10-01,0.35
+Victoria,victoria,2013-01-01,0.39
+Victoria,victoria,2013-04-01,0.36
+Victoria,victoria,2013-07-01,0.36
+Victoria,victoria,2013-10-01,0.36
+Victoria,victoria,2014-01-01,0.39
+Victoria,victoria,2014-04-01,0.37
+Victoria,victoria,2014-07-01,0.35
+Victoria,victoria,2014-10-01,0.36
+Victoria,victoria,2015-01-01,0.35
+Victoria,victoria,2015-04-01,0.31
+Victoria,victoria,2015-07-01,0.29
+Victoria,victoria,2015-10-01,0.29
+Victoria,victoria,2016-01-01,0.29
+Victoria,victoria,2016-04-01,0.29
+Victoria,victoria,2016-07-01,0.24
+Victoria,victoria,2016-10-01,0.22
+Victoria,victoria,2017-01-01,0.22
+Victoria,victoria,2017-04-01,0.19
+Victoria,victoria,2017-07-01,0.13
+Victoria,victoria,2017-10-01,0.12
+Victoria,victoria,2018-01-01,0.12
+Victoria,victoria,2018-04-01,0.13
+Victoria,victoria,2018-07-01,0.12
+Victoria,victoria,2018-10-01,0.12
+Victoria,victoria,2019-01-01,0.13
+Victoria,victoria,2019-04-01,0.12
+Victoria,victoria,2019-07-01,0.11
+Victoria,victoria,2019-10-01,0.11
+Victoria,victoria,2020-01-01,0.11
+Victoria,victoria,2020-04-01,0.11
+Victoria,victoria,2020-07-01,0.12
+Victoria,victoria,2020-10-01,0.12
+Victoria,victoria,2021-01-01,0.1
+Victoria,victoria,2021-04-01,0.08
+Victoria,victoria,2021-07-01,0.09
+Victoria,victoria,2021-10-01,0.09
+Victoria,victoria,2022-01-01,0.08
+Victoria,victoria,2022-04-01,0.08
+Victoria,victoria,2022-07-01,0.06
+Victoria,victoria,2022-10-01,0.08
+Victoria,victoria,2023-01-01,0.07
+Victoria,victoria,2023-04-01,0.09
+Victoria,victoria,2023-07-01,0.1
+Victoria,victoria,2023-10-01,0.08
+Victoria,victoria,2024-01-01,0.07
+Victoria,victoria,2024-04-01,0.1
+Victoria,victoria,2024-07-01,0.1
+Victoria,victoria,2024-10-01,0.11
+Victoria,victoria,2025-01-01,0.09
+Victoria,victoria,2025-04-01,0.1
+Victoria,victoria,2025-07-01,0.09
+Victoria,victoria,2025-10-01,0.1

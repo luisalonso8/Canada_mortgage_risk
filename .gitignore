@@ -15,3 +15,5 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 outputs/*.rds
+!data/raw/cmhc_delinquency.xlsx
+!data/processed/*.csv
