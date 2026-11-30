@@ -17,3 +17,6 @@ data/processed/*
 outputs/*.rds
 !data/raw/cmhc_delinquency.xlsx
 !data/processed/*.csv
+
+Rplots.pdf
+run_log*.txt
