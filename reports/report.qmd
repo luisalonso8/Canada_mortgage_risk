@@ -223,6 +223,42 @@ The house price model beats the baseline (Diebold-Mariano p = 0.005, better in 1
 
 The v2 house price result is predictive, not causal. Standard errors are clustered by province, and there are only ten provinces, so p-values should be read with caution.
 
+## v3: Bayesian hierarchical model
+
+### Model
+v3 refits the analysis as a Bayesian multilevel model. Each province gets its own baseline level and its own unemployment slope, drawn from a common distribution. Provinces with little information are pulled toward the average (partial pooling), which suits a panel with only ten provinces, and every estimate comes with its full uncertainty. Each province's average unemployment and house price growth also enter the model, so the main coefficients keep the same meaning as in the fixed effects models: changes within a province over time. Priors are weakly informative.
+
+### Levels model
+With the v2 specification, the estimates match v2. One more point of unemployment within a province is associated with about 14% higher delinquency. The intervals here are narrower than the clustered standard errors of v2. The reason is that the model treat residuals as independent over time.
+
+### Persistence
+Delinquency moves slowly, soautoregressive errors were tested. The autoregressive coefficient came out at 1.00 (0.99 to 1.02), meaning the residuals behave like a random walk, and the other coefficients stopped being comparable (unemployment fell to 0.01, and the policy rate and covid changed sign). I therefore model persistence the way v1 did, with last quarter's delinquency as a regressor.
+
+### Dynamic model
+Last quarter's delinquency has a coefficient of 0.95 (0.93 to 0.97).
+
+- **House prices:** the short-run effect is -0.008 (-0.010 to -0.005). The long-run effect is -0.146 (-0.239 to -0.098): a sustained one-point higher growth in house prices is associated with about 14% lower delinquency.
+- **Unemployment:** the short-run effect is 0.006 (-0.001 to 0.012). The long-run effect is 0.115 (-0.013 to 0.231), and its interval includes zero once house prices are in the model.
+- **Policy rate:** no short-run effect.
+- **Provinces:** they behave alike once persistence is modelled (spread of baselines 0.02, of unemployment slopes 0.002).
+- **Seasonality:** it appears in quarterly changes (quarter 2 about -0.06 and quarter 3 about -0.04, against quarter 1).
+
+### Out-of-sample validation with the Bayesian models
+I fitted two versions on data up to 2021Q4, with and without house prices, and predicted one quarter ahead for the 16 quarters from 2022Q1 to 2025Q4 (160 observations).
+
+| Model | Root mean squared error | Mean absolute error |
+|---|---|---|
+| Without house prices | 0.0956 | 0.0740 |
+| With house prices | 0.0876 | 0.0646 |
+
+The model with house prices predicts better in 11 of 16 quarters. The difference in expected log predictive density is 21.4 (standard error 7.6). That standard error is optimistic, since the provinces move together within a quarter.
+
+### Scenarios with uncertainty
+The scenarios follow the design above: unemployment rises by 2 or 4 points over four quarters and then stays there. House price growth and the policy rate are held at their last observed values, and the covid indicator is set to 0. For each posterior draw I project delinquency forward, adding quarter-to-quarter noise, and report the median with an 80% interval.
+
+### Sensitivity to priors
+I refitted the dynamic model with a tighter and a wider prior on the coefficients and on the spread across provinces. No posterior median changes by more than 0.002, and no interval limit by more than 0.01.
+
 # Limitations
 
 - The estimates are associations. Factors that move with unemployment, such as local income losses or house prices, can bias them. With province-by-date effects the coefficient falls from 0.154 to 0.034, so much of the link is shared across provinces.
@@ -232,6 +268,7 @@ The v2 house price result is predictive, not causal. Standard errors are cluster
 - The long-run effect depends on persistence close to one (0.955) and is fragile.
 - Validation uses only 16 test quarters. The test has low power, so a non-significant result does not mean the models are equal. The random forests were not tuned.
 - The scenarios have no uncertainty bands and use a simple average across provinces, not one weighted by portfolio size.
+-The v3 results are just associations estimated with ten provinces. The scenarios are simple conditional projections that hold house price growth and the policy rate fixed.
 
 
 # Conclusions 
