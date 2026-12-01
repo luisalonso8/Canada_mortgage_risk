@@ -1,3 +1,4 @@
+source("R/helpers.R")
 library(dplyr)
 library(readr)
 library(cansim)
@@ -14,7 +15,7 @@ unemp  <- read_csv(file.path("data", "processed", "cma_unemployment_quarterly.cs
                    show_col_types = FALSE)
 
 # province of each CMA (used to cluster the standard errors)
-cma_prov <- get_cansim("14-10-0459-01") |>
+cma_prov <- get_cansim_snapshot("14-10-0459-01") |>
   distinct(GEO) |>
   mutate(GEO = as.character(GEO)) |>
   filter(grepl(",", GEO), !grepl("part,", GEO)) |>

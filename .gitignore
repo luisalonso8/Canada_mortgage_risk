@@ -15,3 +15,11 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 outputs/*.rds
+!data/raw/cmhc_delinquency.xlsx
+!data/processed/*.csv
+
+Rplots.pdf
+run_log*.txt
+!data/raw/*.rds
+!data/raw/*.json
+.Rapp.history

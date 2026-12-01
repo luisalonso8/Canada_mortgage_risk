@@ -4,6 +4,10 @@ library(tidyr)
 library(readr)
 
 url <- "https://www.bankofcanada.ca/valet/observations/V39079/json?start_date=2005-01-01"
+raw_path <- "data/raw/boc_V39079.json"
+if (!file.exists(raw_path) || identical(Sys.getenv("REFRESH_DATA"), "true")) {
+  download.file(url, raw_path, mode = "wb")
+}
 obs <- fromJSON(url)$observations
 
 daily <- tibble(

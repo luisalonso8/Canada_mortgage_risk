@@ -29,9 +29,13 @@ scripts <- c(
   "R/22_heterogeinity.R",
   "R/23_validation_tests.R",
   # v2: house prices
-  "R/24_house_price_models.R"
+  "R/24_house_price_models.R",
+  # v3: Bayesian models (the model script must run first)
+  "R/25_bayes_model.R",
+  "R/26_bayes_scenarios.R",
+  "R/27_bayes_validation.R",
+  "R/28_bayes_sensitivity.R"
 )
-
 stopifnot(file.exists(file.path("data", "raw", "cmhc_delinquency.xlsx")))
 
 for (s in scripts) {
