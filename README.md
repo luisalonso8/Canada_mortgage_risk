@@ -95,12 +95,36 @@ Main result: with house prices in the model, delinquency is highly persistent (0
 
 ## How to reproduce
 
-1. Clone the repository and open the project folder in R (the `Canada_mortgage_risk.Rproj` file opens it in RStudio).
-2. Install the packages:
-   `install.packages(c("broom", "cansim", "dplyr", "fixest", "ggplot2", "jsonlite", "knitr", "ranger", "readr", "readxl", "tidyr"))`
-3. Download the CMHC mortgage delinquency Excel file from [CMHC download page URL] and save it as `data/raw/cmhc_delinquency.xlsx`.
-4. Run `source("R/00_run_all.R")`. Statistics Canada and Bank of Canada data download automatically. It takes about 1 minute.
-5. Render the report: `quarto render reports/report.qmd`.
+The raw data are included in the repository (`data/raw/`), so no download is needed and the results do not change when the data sources are updated.
+
+**Requirements:** R (4.5 or later) and a C++ toolchain for Stan (Xcode command line tools on macOS, Rtools on Windows, `build-essential` on Linux). RStudio is optional.
+
+```bash
+git clone https://github.com/luisalonso8/Canada_mortgage_risk.git
+cd Canada_mortgage_risk
+```
+
+Open R in that folder (any terminal, RStudio or VS Code) and restore the exact package versions:
+
+```r
+renv::restore()
+```
+
+Run the full pipeline from the terminal:
+
+```bash
+Rscript R/00_run_all.R
+```
+
+Then render the report:
+
+```bash
+quarto render reports/report.qmd
+```
+
+The first full run fits the Bayesian models and takes about 6 minutes on a laptop. Reruns reuse the saved fits and take about 2 minutes. To refit from scratch, delete the `.rds` files in `outputs/`. Seeds are fixed, and rerunning the pipeline reproduces every table and model result. Figures can differ slightly at the byte level between machines.
+
+**Updating the data.** The downloads from Statistics Canada and the Bank of Canada were saved on 30 November 2026. To fetch current data instead, run `REFRESH_DATA=true Rscript R/00_run_all.R`. Results will then differ from the report.
 
 ## Repository structure
 
